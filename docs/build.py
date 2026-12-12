@@ -6,457 +6,258 @@ Usage:
     python3 docs/build.py
 """
 
+from __future__ import annotations
+
 from pathlib import Path
+import random
 import html
 import re
 import sys
 
 
-CSS = """    :root {
-      --bg: #ffffff;
-      --bg-subtle: #f8fafc;
-      --bg-callout: #f1f5f9;
-      --border: #e2e8f0;
-      --border-strong: #cbd5e1;
-      --text: #0f172a;
-      --text-muted: #475569;
-      --text-faint: #64748b;
-      --accent: #1d4ed8;
-      --accent-soft: #eff6ff;
-      --accent-border: #93c5fd;
-      --part-bg: #0f172a;
-      --part-text: #f8fafc;
-      --code-bg: #f1f5f9;
-      --sidebar-w: 280px;
-      --header-h: 58px;
-      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
-      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+CSS = """
+    :root {
+      --paper:#fcfbf7; --ink:#182f33; --muted:#516567; --line:#d5dfda;
+      --accent:#11665c; --wash:#e5f1ec; --warn:#f9eed5; --bar:68px;
+      font:16px/1.65 system-ui,sans-serif;
+      scroll-padding-top:calc(var(--bar) + 20px);
     }
-
-    [data-theme="dark"] {
-      --bg: #0b1120;
-      --bg-subtle: #111827;
-      --bg-callout: #1e293b;
-      --border: #1e293b;
-      --border-strong: #334155;
-      --text: #e2e8f0;
-      --text-muted: #94a3b8;
-      --text-faint: #64748b;
-      --accent: #60a5fa;
-      --accent-soft: #172554;
-      --accent-border: #1e40af;
-      --part-bg: #1e293b;
-      --part-text: #f8fafc;
-      --code-bg: #1e293b;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: calc(var(--header-h) + 24px);
-    }
-
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: var(--font-sans);
-      font-size: 16px;
-      line-height: 1.68;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .topbar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: var(--header-h);
-      background: var(--bg);
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 20px;
-      z-index: 100;
-    }
-
-    .topbar-left {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .brand {
-      font-weight: 700;
-      font-size: 0.95rem;
-      letter-spacing: 0.02em;
-      color: var(--text);
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .brand-tag {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 2px 7px;
-      border-radius: 4px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      border: 1px solid var(--accent-border);
-    }
-
-    .topbar-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .btn {
-      background: var(--bg-subtle);
-      color: var(--text);
-      border: 1px solid var(--border-strong);
-      border-radius: 6px;
-      padding: 6px 11px;
-      font-size: 0.8rem;
-      font-weight: 500;
-      cursor: pointer;
-      font-family: var(--font-sans);
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      transition: border-color 0.15s, background 0.15s;
-    }
-
-    .btn:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    .menu-toggle { display: none; }
-
-    .layout {
-      display: flex;
-      padding-top: var(--header-h);
-      min-height: 100vh;
-    }
-
-    .sidebar {
-      position: fixed;
-      top: var(--header-h);
-      bottom: 0;
-      left: 0;
-      width: var(--sidebar-w);
-      background: var(--bg-subtle);
-      border-right: 1px solid var(--border);
-      overflow-y: auto;
-      padding: 20px 16px 40px;
-      z-index: 90;
-    }
-
-    .toc-group-title {
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text-faint);
-      margin: 18px 0 6px 8px;
-    }
-
-    .toc-group-title:first-child { margin-top: 0; }
-
-    .toc-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-
-    .toc-list a {
-      display: flex;
-      gap: 8px;
-      padding: 5px 8px;
-      border-radius: 5px;
-      text-decoration: none;
-      color: var(--text-muted);
-      font-size: 0.84rem;
-      line-height: 1.35;
-      transition: background 0.12s, color 0.12s;
-    }
-
-    .toc-list a:hover {
-      background: var(--bg-callout);
-      color: var(--text);
-    }
-
-    .toc-list a.active {
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-weight: 600;
-    }
-
-    .toc-num {
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      color: var(--text-faint);
-      min-width: 22px;
-      padding-top: 1px;
-    }
-
-    .toc-list a.active .toc-num { color: var(--accent); }
-
-    .content {
-      margin-left: var(--sidebar-w);
-      flex: 1;
-      padding: 40px 48px 96px;
-      max-width: calc(var(--sidebar-w) + 880px);
-    }
-
-    .doc-inner {
-      max-width: 760px;
-      margin: 0 auto;
-    }
-
-    .hero {
-      padding-bottom: 24px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 32px;
-    }
-
-    .eyebrow {
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 10px;
-    }
-
-    .hero h1 {
-      font-size: 2.3rem;
-      line-height: 1.18;
-      letter-spacing: -0.02em;
-      margin: 0 0 14px;
-    }
-
-    .meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      color: var(--text-faint);
-    }
-
-    .part-banner {
-      margin: 52px 0 24px;
-      padding: 14px 18px;
-      background: var(--part-bg);
-      color: var(--part-text);
-      border-radius: 8px;
-      display: flex;
-      align-items: baseline;
-      gap: 12px;
-    }
-
-    .part-label {
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      opacity: 0.75;
-    }
-
-    .part-title {
-      font-size: 1.15rem;
-      font-weight: 700;
-      margin: 0;
-    }
-
-    h2 {
-      font-size: 1.5rem;
-      line-height: 1.3;
-      margin: 40px 0 14px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border);
-      letter-spacing: -0.015em;
-    }
-
-    h3 {
-      font-size: 1.12rem;
-      line-height: 1.35;
-      margin: 26px 0 10px;
-      color: var(--text);
-    }
-
-    h4 {
-      font-size: 0.96rem;
-      line-height: 1.4;
-      margin: 20px 0 8px;
-      color: var(--text-muted);
-    }
-
-    p { margin: 0 0 14px; }
-
-    ul, ol {
-      margin: 0 0 16px;
-      padding-left: 24px;
-    }
-
-    li { margin-bottom: 6px; }
-
-    blockquote, .callout {
-      margin: 18px 0;
-      padding: 14px 18px;
-      background: var(--bg-callout);
-      border-left: 4px solid var(--accent);
-      border-radius: 0 6px 6px 0;
-    }
-
-    blockquote p:last-child, .callout p:last-child { margin-bottom: 0; }
-
-    .callout-def {
-      background: var(--accent-soft);
-      border-left: 4px solid var(--accent);
-    }
-
-    .callout-warn {
-      border-left-color: #d97706;
-    }
-
-    .math-block {
-      overflow-x: auto;
-      padding: 10px 0;
-      margin: 14px 0;
-      text-align: center;
-    }
-
-    .table-wrap {
-      overflow-x: auto;
-      margin: 18px 0;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.9rem;
-    }
-
-    th, td {
-      text-align: left;
-      padding: 10px 14px;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-    }
-
-    th {
-      background: var(--bg-subtle);
-      font-weight: 600;
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--text-muted);
-    }
-
-    tr:last-child td { border-bottom: none; }
-
-    .badge {
-      display: inline-block;
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 4px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      border: 1px solid var(--accent-border);
-      vertical-align: middle;
-      margin-right: 6px;
-    }
-
-    .card {
-      border: 1px solid var(--border);
-      background: var(--bg-subtle);
-      border-radius: 8px;
-      padding: 14px 16px;
-      margin: 16px 0;
-    }
-
-    .card p:last-child, .card ul:last-child { margin-bottom: 0; }
-
-    code {
-      font-family: var(--font-mono);
-      font-size: 0.86em;
-      background: var(--code-bg);
-      padding: 1px 5px;
-      border-radius: 4px;
-    }
-
-    @media (max-width: 980px) {
-      .menu-toggle { display: inline-block; }
-      .sidebar {
-        transform: translateX(-100%);
-        transition: transform 0.2s ease;
-        box-shadow: 4px 0 24px rgba(0, 0, 0, 0.15);
+    @media screen {
+      :root[data-theme=dark] {
+        color-scheme:dark;
+        --paper:#102327; --ink:#edf3ed; --muted:#b2c3be; --line:#345055;
+        --accent:#8dddc9; --wash:#1b393a; --warn:#403625;
       }
-      .sidebar.open { transform: translateX(0); }
-      .content {
-        margin-left: 0;
-        padding: 28px 20px 72px;
-        max-width: 100%;
-      }
-      .hero h1 { font-size: 1.85rem; }
     }
-
+    * { box-sizing:border-box }
+    body { margin:0; color:var(--ink); background:var(--paper) }
+    a { color:var(--accent); text-underline-offset:4px }
+    button,input { font:inherit; color:inherit; border:0; background:none }
+    button { cursor:pointer }
+    svg { fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round }
+    :focus-visible { outline:3px solid #c18230; outline-offset:3px }
+    .skip { position:fixed; top:-100px; background:var(--paper); z-index:4 }
+    .skip:focus { top:8px }
+    .wide { width:min(89%,1180px); margin:auto }
+    .topbar { position:sticky; top:0; z-index:3; background:var(--paper); border-bottom:1px solid var(--line) }
+    .bar,.bar a,.bar button,.actions,.actions a,.field { display:flex; align-items:center; gap:9px }
+    .bar { height:calc(var(--bar) - 1px); font-size:.88rem; font-weight:550 }
+    .bar a,.bar button,.actions a,nav a { text-decoration:none; color:inherit }
+    .bar a,.bar button { padding:10px; border-radius:6px }
+    .bar .brand { margin-right:auto; padding:0; font:bold 27px Georgia,serif; letter-spacing:.04em }
+    .brand svg { color:var(--accent) }
+    .bar :is(a,button):hover,nav a:hover { color:var(--accent); background:var(--wash) }
+    #theme { border:1px solid var(--line); border-radius:50% }
+    #theme[aria-pressed=true] svg:first-child,#theme[aria-pressed=false] svg:last-child,#menu { display:none }
+    #progress { position:absolute; inset:auto 0 -1px; height:3px; background:#cb984b; transform-origin:left }
+    .hero { background:radial-gradient(ellipse at 76% 55%,#15494b,transparent 55%),#092a32; color:#fffcf1; overflow:hidden }
+    .cover { position:relative; isolation:isolate; padding:48px 0 }
+    .sky { position:absolute; z-index:-1; stroke:none; width:63%; right:-10%; height:100%; top:0 }
+    .eyebrow,.toc-group-title,.part-label,.meta { text-transform:uppercase; font-size:.74rem; font-weight:700; letter-spacing:.11em }
+    .eyebrow { color:#efca8b }
+    h1,h2,.part-title { font-family:Georgia,'Times New Roman',serif; font-weight:normal; text-wrap:balance; margin:0; letter-spacing:-.03em; line-height:1.06 }
+    h1 { font-size:clamp(3rem,5.1vw,4.6rem); margin:16px 0 18px }
+    .cover p { max-width:min(53%,510px); color:#d4e3df; font-size:1.08rem; margin:0 0 26px; line-height:1.55 }
+    .actions { gap:24px; font-weight:600; font-size:.94rem }
+    .actions a { padding:12px 0 }
+    .actions a:first-child { background:#f3ce90; color:#102d30; padding:12px 19px; border-radius:7px }
+    .actions a:hover { text-decoration:underline }
+    .layout { display:grid; grid-template-columns:27% minmax(0,1fr); gap:6%; padding-bottom:80px }
+    nav { position:sticky; top:var(--bar); align-self:start; max-height:calc(100dvh - var(--bar)); overflow:auto; padding:0 22px 30px 0; border-right:1px solid var(--line); scrollbar-width:thin; scrollbar-color:var(--line) transparent }
+    .filter { background:var(--paper); padding:34px 0 10px; position:sticky; top:0 }
+    label { font-size:1.16rem; font-weight:650 }
+    .field { margin-top:12px; padding:8px 12px; color:var(--muted); border:1px solid var(--line); border-radius:7px }
+    input { min-width:0; flex:1; font-size:1rem }
+    input::placeholder { color:var(--muted) }
+    .toc-group-title { margin:16px 0 6px; color:var(--muted); font-size:.69rem }
+    nav ul { list-style:none; padding:0; margin:0 }
+    nav a { display:flex; padding:8px 10px; gap:12px; border-radius:5px; font-size:.91rem; line-height:1.45 }
+    .toc-num { color:var(--muted); font-variant-numeric:tabular-nums }
+    nav [aria-current] { background:var(--wash); color:var(--accent); font-weight:650; box-shadow:inset 3px 0 var(--accent) }
+    article { padding:40px 0; font-size:1.08rem; line-height:1.75; overflow-wrap:anywhere }
+    .meta,.part-label { color:var(--accent) }
+    .meta span { border-left:1px solid var(--line); margin-left:10px; padding-left:14px }
+    h2 { font-size:clamp(2rem,3.2vw,3rem); margin:12px 0 24px; line-height:1.14 }
+    h3 { margin:32px 0 10px; line-height:1.35; color:var(--accent) }
+    section { margin-bottom:46px }
+    section + section { padding-top:28px; border-top:1px solid var(--line) }
+    .part-banner { border-top:3px solid var(--accent); padding:18px 0 }
+    .part-title { display:block; font-size:1.8rem; margin:6px 0 }
+    article li { margin-bottom:10px }
+    article li::marker { color:var(--accent); font-weight:bold }
+    .callout,.card { background:var(--wash); border-radius:0 9px 9px 0; padding:18px 24px; border-left:4px solid var(--accent); margin:20px 0 }
+    .callout p { margin:0 }
+    .callout-warn { background:var(--warn); border-color:#ca923d }
+    .table-wrap,.math-block,pre { overflow:auto; margin:24px 0 }
+    .math-block { text-align:center; padding:10px; background:var(--wash) }
+    table { width:100%; min-width:560px; border-collapse:collapse; font-size:.91rem; line-height:1.55 }
+    th,td { text-align:left; vertical-align:top; border:1px solid var(--line); padding:12px }
+    th,.badge { background:var(--wash); color:var(--accent); font-weight:700 }
+    .badge { padding:3px 6px }
+    @media(max-width:900px) {
+      #menu { display:flex }
+      .layout { display:block }
+      nav { display:none; position:fixed; left:0; width:min(90%,370px); padding:0 20px 36px; background:var(--paper); z-index:2; box-shadow:0 15px 40px #0003; overscroll-behavior:contain }
+      nav.open { display:block }
+      .filter { padding-top:16px }
+      .sky { right:-14% }
+    }
+    @media(max-width:700px) {
+      :root { --bar:60px }
+      .wide { width:91% }
+      .bar { gap:2px }
+      .bar .brand { font-size:21px; gap:5px }
+      .brand svg { width:29px }
+      .bar span,#menu svg { display:none }
+      .bar a,.bar button { padding:9px 7px }
+      .cover { padding:34px 0 }
+      .eyebrow { font-size:.62rem; letter-spacing:.08em }
+      .sky { right:-34%; width:94%; opacity:.23 }
+      h1 { font-size:clamp(1.85rem,8.7vw,3rem) }
+      .cover p { max-width:95%; font-size:1rem }
+      .actions { gap:14px; font-size:.85rem; flex-wrap:wrap }
+      .actions a:first-child { padding:11px 12px }
+      article { padding-top:26px; font-size:1rem }
+      .callout,.card { padding:14px 16px }
+      .meta { font-size:.65rem }
+    }
+    @media(max-width:360px) {
+      .actions svg { display:none }
+      .actions { gap:10px }
+    }
     @media print {
-      .topbar, .sidebar { display: none !important; }
-      .layout { padding-top: 0; }
-      .content { margin-left: 0; padding: 0; max-width: 100%; }
-      .doc-inner { max-width: 100%; }
-      body { font-size: 11pt; color: #000; background: #fff; }
-      .part-banner { background: #eee; color: #000; border: 1px solid #999; break-after: avoid; }
-      h2, h3 { break-after: avoid; }
-      .card, blockquote, .table-wrap { break-inside: avoid; }
-    }"""
-
-
-JS = """    const htmlEl = document.documentElement;
-    const themeBtn = document.getElementById('themeToggle');
-    const savedTheme = localStorage.getItem('bcef-theme');
-    if (savedTheme) {
-      htmlEl.setAttribute('data-theme', savedTheme);
-      themeBtn.textContent = savedTheme === 'dark' ? 'Light mode' : 'Dark mode';
+      :root { font-size:10pt }
+      .topbar,nav,nav.open,.sky,.actions,.skip,article>a { display:none }
+      .wide { width:100% }
+      .layout { display:block }
+      .hero,.hero p,.eyebrow { color:black; background:white }
+      .cover,article { padding:0 }
+      h1 { font-size:30pt }
+      h2,h3,.part-banner { break-after:avoid }
+      tr,.callout { break-inside:avoid }
+      table { min-width:0; font-size:9pt }
+      .table-wrap,.math-block { overflow:visible }
+      .math-block { font-size:9pt }
     }
-    themeBtn.addEventListener('click', () => {
-      const next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      htmlEl.setAttribute('data-theme', next);
-      localStorage.setItem('bcef-theme', next);
-      themeBtn.textContent = next === 'dark' ? 'Light mode' : 'Dark mode';
-    });
+"""
 
-    const sidebar = document.getElementById('sidebar');
-    const menuBtn = document.getElementById('menuToggle');
-    menuBtn.addEventListener('click', () => sidebar.classList.toggle('open'));
-    sidebar.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => sidebar.classList.remove('open'));
-    });
+JS = """
+    const root = document.documentElement;
+    const theme = document.querySelector('#theme');
+    function applyTheme(mode) {
+      root.dataset.theme = mode;
+      theme.setAttribute('aria-pressed', mode === 'dark');
+    }
+    try { applyTheme(localStorage.getItem('bcef-theme') || 'light'); } catch {}
+    theme.onclick = () => {
+      applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+      try { localStorage.setItem('bcef-theme', root.dataset.theme); } catch {}
+    };
 
-    const sections = Array.from(document.querySelectorAll('main section[id]'));
-    const tocLinks = Array.from(document.querySelectorAll('.toc-list a'));
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const id = entry.target.getAttribute('id');
-          tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
-        }
+    const nav = document.querySelector('#sidebar');
+    const menu = document.querySelector('#menu');
+    const input = document.querySelector('#search');
+    const links = [...nav.querySelectorAll('a')];
+    const sections = links.map(link => document.querySelector(link.hash));
+    const index = sections.map(section => section.textContent.toLowerCase());
+    function setMenu(open) {
+      nav.classList.toggle('open', open);
+      menu.setAttribute('aria-expanded', open);
+      if (open) input.focus({preventScroll: true});
+    }
+    menu.onclick = () => setMenu(!nav.classList.contains('open'));
+    document.addEventListener('click', e => {
+      if (!menu.contains(e.target) && (!nav.contains(e.target) || e.target.closest('a'))) setMenu(false);
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && nav.classList.contains('open') && !input.value) {
+        setMenu(false);
+        menu.focus();
+      }
+    });
+    input.oninput = () => {
+      const term = input.value.toLowerCase().trim();
+      let count = 0;
+      links.forEach((link, i) => {
+        const match = index[i].includes(term) || link.querySelector('.toc-num').textContent.startsWith(term);
+        link.parentElement.hidden = !match;
+        if (match) count++;
       });
-    }, { rootMargin: '-80px 0px -70% 0px', threshold: 0 });
-    sections.forEach(sec => observer.observe(sec));"""
+      nav.querySelectorAll('ul').forEach(list => {
+        list.previousElementSibling.hidden = list.hidden = !list.querySelector('li:not([hidden])');
+      });
+      document.querySelector('#status').textContent = term ? count + (count === 1 ? ' result' : ' results') : '';
+      nav.scrollTop = 0;
+    };
+    input.onkeydown = e => {
+      if (e.key === "Enter") nav.querySelector('li:not([hidden]) a')?.click();
+    };
+
+    const progress = document.querySelector('#progress');
+    let current;
+    function trackReading() {
+      const end = root.scrollHeight - innerHeight;
+      progress.style.transform = 'scaleX(' + (end > 0 ? scrollY / end : 0) + ')';
+      let i = 0;
+      while (i + 1 < sections.length && sections[i + 1].getBoundingClientRect().top <= 110) i++;
+      if (scrollY >= end - 1) i = links.length - 1;
+      if (links[i] === current) return;
+      current?.removeAttribute('aria-current');
+      current = links[i];
+      current.setAttribute('aria-current', 'location');
+      if (!input.value && !nav.matches(':hover') && nav.clientHeight) {
+        const y = current.getBoundingClientRect().top - nav.getBoundingClientRect().top;
+        if (y < input.parentElement.parentElement.offsetHeight || y + current.offsetHeight > nav.clientHeight) nav.scrollTop += y - nav.clientHeight / 2;
+      }
+    }
+    addEventListener('scroll', trackReading, {passive: true});
+    addEventListener('resize', trackReading);
+    addEventListener('load', trackReading);
+    trackReading();
+"""
+
+
+def icon(path):
+    return f'<svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="{path}"/></svg>'
+
+
+def sky_chart():
+    """Decorative celestial grid. Keep generated markup stable across builds."""
+    rng = random.Random(23)
+    stars = "".join(
+        f'<circle cx="{rng.randrange(-340, 400)}" cy="{rng.randrange(-210, 210)}" r="{rng.choice([.5, .8, 1, 1.4])}"/>'
+        for _ in range(118)
+    )
+    meridians = "".join(f'<ellipse rx="{r}" ry="124"/>' for r in (32, 62, 88, 107, 120))
+    ticks = "".join(f'<path transform="rotate({i})" d="M0 -164v{9 if i % 30 == 0 else 4}"/>' for i in range(0, 360, 3))
+    return f"""<svg class="sky" viewBox="-340 -210 740 420" aria-hidden="true">
+      <defs>
+        <radialGradient id="sphere" cx=".22" cy=".16" r=".85">
+          <stop stop-color="#387e79"/><stop offset="1" stop-color="#092c34"/>
+        </radialGradient>
+        <path id="star" d="M0-17Q1-1 12 0Q1 1 0 17Q-1 1-12 0Q-1-1 0-17"/>
+      </defs>
+      <g fill="#dbe9d9">{stars}</g>
+      <g stroke="#99cbc0" stroke-width=".75" opacity=".6">
+        <circle r="200" stroke-dasharray="2 6"/><circle r="167"/>{ticks}
+        <path d="M-340 0H400M0-210V210M-240-150 240 150" stroke-dasharray="5 6"/>
+      </g>
+      <g transform="rotate(-23)" stroke="#f7cd83">
+        <ellipse rx="265" ry="58"/>
+        <g stroke="#93cfc1" stroke-width=".8">
+          <circle r="124" fill="url(#sphere)"/>
+          <g opacity=".65">{meridians}
+            <path d="M0-124V124M-124 0H124M-120-31H120M-120 31H120M-107-62H107M-107 62H107M-88-87H88M-88 87H88M-62-107H62M-62 107H62"/>
+          </g>
+        </g>
+        <path d="M0-195V195" stroke-dasharray="4 4"/>
+        <path d="M-265 0a265 58 0 0 0 530 0" stroke-width="1.7"/>
+        <circle cx="-192" cy="40" r="6" fill="#ffda91"/>
+        <circle cx="226" cy="30" r="4" fill="#ffda91"/>
+      </g>
+      <g fill="#ffda91"><use href="#star" x="-180" y="-98"/><use href="#star" x="189" y="62"/>
+        <use href="#star" transform="translate(0 -167) scale(.7)"/></g>
+    </svg>"""
 
 
 def parse_frontmatter(text: str):
@@ -756,47 +557,54 @@ def build(md_path: Path, out_path: Path) -> None:
 {CSS}
   </style>
 </head>
-<body>
-
+<body id="top">
+  <a class="skip" href="#introduction">Skip to introduction</a>
   <header class="topbar">
-    <div class="topbar-left">
-      <button class="btn menu-toggle" id="menuToggle" aria-label="Toggle contents">Contents</button>
-      <a class="brand" href="#top">
-        <span>BCEF</span>
-        <span class="brand-tag">{html.escape(tag_label)}</span>
+    <div class="wide bar">
+      <a class="brand" href="#top" aria-label="BCEF home">
+        <svg viewBox="0 0 40 36" width="40" height="36" aria-hidden="true">
+          <path d="M2 10q10 0 18 7 8-7 18-7v19q-10 0-18 5-8-5-18-5zM20 17v17M6 6q6 1 9 4M34 6q-6 1-9 4"/>
+          <path d="M20 1v12m-4-8h8"/>
+        </svg>BCEF
       </a>
+      <button id="menu" aria-controls="sidebar" aria-expanded="false">{icon("M3 6h18M3 12h18M3 18h18")}Contents</button>
+      <a href="biblical-creation-epistemic-framework.md" download aria-label="Download Markdown" title="Download Markdown">{icon("M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5")}<span>Markdown</span></a>
+      <button onclick="window.print()" aria-label="Print or save as PDF" title="Print or save as PDF">{icon("M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1")}<span>Print / PDF</span></button>
+      <button id="theme" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">{icon("M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z")}{icon("M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1")}</button>
     </div>
-    <div class="topbar-actions">
-      <a class="btn" href="biblical-creation-epistemic-framework.md" download>Markdown</a>
-      <button class="btn" id="themeToggle" aria-label="Toggle color theme">Dark mode</button>
-      <button class="btn" onclick="window.print()">Print / PDF</button>
-    </div>
+    <div id="progress"></div>
   </header>
-
-  <div class="layout" id="top">
-    <nav class="sidebar" id="sidebar" aria-label="Table of contents">
-      {"".join(toc_html_parts)}
-    </nav>
-
-    <main class="content">
-      <article class="doc-inner">
-
-        <header class="hero">
-          <div class="eyebrow">Scripture, observation, and inference</div>
-          <h1>{html.escape(h1_title)}</h1>
-          <div class="meta-row">
-            <span>Version: {html.escape(version)}</span>
-            <span>Timezone: {html.escape(timezone)}</span>
-            <span>Sections: {html.escape(sec_count)}</span>
+  <main>
+    <div class="hero">
+      <div class="wide cover">
+        {sky_chart()}
+        <div class="eyebrow">Scripture, observation, and inference</div>
+        <h1>{html.escape(h1_title).replace(" Epistemic", "<br>Epistemic")}</h1>
+        <p>BCEF starts with the authority of Scripture. Use it to evaluate scientific and historical claims.</p>
+        <div class="actions">
+          <a href="#s15">Evaluate a claim {icon("M4 12h16m-6-6 6 6-6 6")}</a>
+          <a href="#s23">Worked examples {icon("M5 19 19 5M6 5h13v13")}</a>
+        </div>
+      </div>
+    </div>
+    <div class="wide layout">
+      <nav id="sidebar" aria-label="Table of contents">
+        <div class="filter">
+          <label for="search">Contents</label>
+          <div class="field">{icon("M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0m-2 5 6 6")}
+            <input type="search" id="search" placeholder="Find a section" aria-label="Search section titles and text">
           </div>
-        </header>
-
+          <small id="status" role="status"></small>
+        </div>
+        {"".join(toc_html_parts)}
+      </nav>
+      <article>
+        <div class="meta" title="{html.escape(version)} ({html.escape(timezone)})">{html.escape(tag_label)} <span>{html.escape(sec_count)} sections</span></div>
         {"".join(article_chunks)}
-
+        <a href="#top">Back to top ↑</a>
       </article>
-    </main>
-  </div>
-
+    </div>
+  </main>
   <script>
 {JS}
   </script>
