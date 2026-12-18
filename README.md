@@ -2,13 +2,15 @@
 
 The Biblical Creation Epistemic Framework (BCEF) is a method for evaluating scientific, statistical, empirical, and historical claims from the premise that Scripture is authoritative and true, the biblical creation account is actual history, and the present creation is about 6,000 years old.
 
+Phase 3 evaluates each claim independently. Preserve reliable evidence even when a proposed explanation conflicts with BCEF. A study may yield no reliable findings.
+
 BCEF separates direct observation from calibration, physical interpretation, and out-of-domain extrapolation. It compares models by scriptural alignment, empirical fit, operational rigor, explanatory coverage, and assumption cost.
 
 ## Repository layout
 
-- `docs/biblical-creation-epistemic-framework.md`: Full Phase 2 Markdown specification (single source of truth, 23 sections).
+- `docs/biblical-creation-epistemic-framework.md`: Phase 3 Markdown specification based on updated R4 (23 sections, single source of truth).
 - `docs/index.html`: Standalone HTML documentation generated from the Markdown source.
-- `docs/build.py`: Zero-dependency Python 3.8+ script that rebuilds `docs/index.html` from `docs/biblical-creation-epistemic-framework.md`.
+- `docs/build.py`: Python 3.8+ standard-library script that rebuilds the page and references 01–05.
 - `skills/bcef/SKILL.md`: Base agent skill file for AI assistants.
 - `skills/bcef/references/`: Six modular reference files (`bcef_reference_01_foundations.md` through `bcef_reference_06_logical_fallacies.md`) for on-demand loading.
 
@@ -57,7 +59,7 @@ The consumer Grok chat app does not have a native `SKILL.md` uploader. Use **Gro
 
 Tools that follow the `agentskills.io` layout (such as Codex, Claude Code, OpenCode, and Gemini CLI) can use `skills/bcef/` directly. Copy `skills/bcef/` into `.agents/skills/bcef/` (or your agent's local skills directory), or install from GitHub if your CLI supports `npx skills add`.
 
-## Rebuild the HTML site
+## Rebuild the HTML page and skill references
 
 Edit `docs/biblical-creation-epistemic-framework.md`, then run:
 
@@ -65,4 +67,4 @@ Edit `docs/biblical-creation-epistemic-framework.md`, then run:
 python3 docs/build.py
 ```
 
-The script uses only the Python 3.8+ standard library and writes the updated page to `docs/index.html`.
+The default build writes `docs/index.html` and reference files 01–05. Review `skills/bcef/SKILL.md` and the fallacy catalog (06) separately when the rules change. See [the build notes](docs/README.md).

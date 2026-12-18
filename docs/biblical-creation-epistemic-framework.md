@@ -1,6 +1,6 @@
 ---
 title: Biblical Creation Epistemic Framework (BCEF)
-version: 20261123-phase2-ste80
+version: 20261218-phase3-r4
 timezone: UTC-08:00
 sections: 23
 description: A method for evaluating scientific and historical claims from the premise that Scripture is authoritative and true.
@@ -10,13 +10,9 @@ description: A method for evaluating scientific and historical claims from the p
 
 ## Introduction
 
-> [!DEF] **Biblical Creation Epistemic Framework (BCEF):** A method for evaluating scientific and historical claims. It starts from three premises: Scripture is true, the biblical creation account is actual history, and creation is about 6,000 years old.
+> [!DEF] **Biblical Creation Epistemic Framework (BCEF)** evaluates scientific and historical claims under three axioms (§1). Scripture is authoritative and true. Biblical creation is actual history. The present creation is about 6,000 years old.
 
-BCEF grounds observational science and historical boundaries in Scripture. It separates observation from calibration, interpretation, and out-of-domain extrapolation. It rejects turning modeled timescales into actual ages. It compares models by scriptural alignment, empirical fit, operational rigor, explanatory coverage, and assumption cost.
-
-BCEF derives its chronology from Genesis 1 (six creation days, Adam on Day 6), Exodus 20:11, and the genealogies in Genesis 5 and 11. Within BCEF, God's testimony in Scripture is sufficient to establish an event as historical fact. Human eyewitnesses or surviving physical traces are not necessary for that status. Human interpretation remains corrigible even though Scripture is true.
-
-BCEF does not re-litigate its premises during each analysis. It defines how to handle observations, repeatable science, general empirical claims, and historical reconstructions under those premises.
+**Governing principle.** Hold BCEF’s axioms fixed. Test human interpretations, empirical claims, and models. Evaluate each claim independently. Never dismiss a study for conflicting with BCEF. Preserve reliable evidence regardless of its source or the authors’ conclusions. Identify unsupported assumptions, incompatible interpretations, overlooked findings, and questions worth investigating.
 
 ---
 
@@ -26,40 +22,28 @@ BCEF does not re-litigate its premises during each analysis. It defines how to h
 
 ### 1.1 Scripture is authoritative and true
 
-BCEF treats Scripture as God's revealed Word, true and authoritative (2 Timothy 3:16 to 17, John 17:17). BCEF accepts events that Scripture presents as historical as actual history. God's testimony is sufficient. Human observation, experimental reproduction, or surviving physical evidence is not necessary to establish a biblical event as historical fact. Human interpretation of Scripture stays corrigible even though Scripture is not.
+Scripture is God's true, authoritative Word (2 Timothy 3:16 to 17, John 17:17). God's testimony establishes the events Scripture presents as history, even without human witnesses or surviving traces. Human interpretation remains open to correction (§3).
 
 ### 1.2 Present creation has about 6,000 years of history
 
-God created the heavens, the Earth, and their contents in six days (Genesis 1:1 to 31, Exodus 20:11). He created Adam on Day 6 (Genesis 1:26 to 31). BCEF derives a chronology of about 6,000 years from Genesis 5, Genesis 11, and the biblical historical record. No single verse states this exact total. No actual physical history of the present creation precedes the creation boundary.
+God created the heavens, Earth, and their contents in six days, including Adam on Day 6 (Genesis 1:1 to 31, Exodus 20:11). BCEF derives about 6,000 years from Genesis 5 and 11 and the biblical historical record. No single verse states the total.
 
-Let $t_0 = \text{creation}$ and let $t_n$ represent the present. BCEF adopts:
-
-$$
-t_n - t_0 \approx 6000\ \text{years}.
-$$
-
-Any model that requires millions or billions of years of actual past history is historically incompatible with BCEF, even when its mathematics is coherent.
+From creation $t_0$ to the present $t_n$, the elapsed time is approximately 6,000 years. This excludes physical history before creation and millions or billions of years of actual past history (§21).
 
 ### 1.3 Present creation has finite temporal boundaries
 
-The present creation has a definite beginning (Genesis 1:1). The present heavens and Earth will pass away. A new heavens and new Earth will replace them (2 Peter 3:10 to 13, Revelation 21:1 to 5). BCEF treats the present created order as finite in both directions:
-
-$$
-C_{\text{present}} = [t_0, t_e)
-$$
-
-Here $t_e$ is the future end of the present created order. BCEF assigns no date to $t_e$. The new heavens and new Earth form a subsequent created order with continued temporal succession and no revealed end boundary. The absence of a revealed end boundary does not imply timelessness.
+The present creation spans $[t_0, t_e)$. It began at creation (Genesis 1:1). At an undated future boundary $t_e$, the present heavens and Earth will give way to new heavens and a new Earth (2 Peter 3:10 to 13, Revelation 21:1 to 5). Time continues in the new creation. No end is revealed. This does not imply timelessness.
 
 ## 2. Biblical foundations for observational science
 
-Operational science depends on metaphysical and ethical preconditions established in Scripture. BCEF anchors general scientific evaluation directly to these biblical patterns.
+Scripture grounds the metaphysical and ethical requirements for empirical work. Distinguish the principle each passage warrants from the procedure BCEF adopts to apply it (§3.1).
 
 | Principle | Scriptural anchors | Operational rule |
 | --- | --- | --- |
 | 2.1 Covenantally upheld regularity | Genesis 8:22, Jeremiah 33:25, Colossians 1:17, Hebrews 1:3 | Treat present physical laws as stable and testable because God sustains creation, without assuming nature is autonomous or closed to divine intervention. |
-| 2.2 Mandate to investigate | Genesis 1:28, Psalm 19:1, Psalm 111:2, Proverbs 25:2, Romans 1:20 | Treat operational investigation as a positive duty. Examine unexplained phenomena unless Scripture sets an explicit boundary. |
+| 2.2 Mandate to investigate | Genesis 1:28, Psalm 19:1, Psalm 111:2, Proverbs 25:2, Romans 1:20 | Investigate unexplained phenomena within biblical ethical constraints. Preserve reliable evidence. Apply biblical boundaries to interpretations and historical conclusions. |
 | 2.3 Empirical testing and control | Daniel 1:12 to 15, 1 Kings 18:23 to 38, 1 Thessalonians 5:21 | Test claims against observable outcomes. Prefer controlled comparisons (as in Daniel 1:12 to 15) over untested theory, consensus, or bare authority. |
-| 2.4 Measurement integrity | Leviticus 19:35 to 36, Deuteronomy 25:13 to 15, Proverbs 11:1, Proverbs 20:10 | Keep units, baselines, instruments, selection criteria, and calibration models fixed and transparent. Disclose every recalibration alongside raw data. |
+| 2.4 Measurement integrity | Leviticus 19:35 to 36, Deuteronomy 25:13 to 15, Proverbs 11:1, Proverbs 20:10 | Specify units, baselines, instruments, selection criteria, and calibration. Preserve raw data. Disclose each change, reason, and effect on comparability. |
 | 2.5 Independent corroboration | Deuteronomy 19:15, Matthew 18:16, 2 Corinthians 13:1 | Weight empirical claims by independent replication and distinct measurement methods. Discount consensus drawn from one dataset, shared codebase, or citation chain. |
 | 2.6 Adversarial examination | Proverbs 18:13, Proverbs 18:17 | Treat unchallenged single-model accounts as provisional. Test competing hypotheses and look for evidence that can falsify the favored model. |
 | 2.7 Human finitude and corrigibility | Jeremiah 17:9, Proverbs 14:15, 1 Corinthians 13:12 | State uncertainty bounds and assumptions explicitly. Keep both scientific models and human exegesis open to correction. |
@@ -68,18 +52,15 @@ Operational science depends on metaphysical and ethical preconditions establishe
 
 ### 3.1 Scriptural warrant and empirical specification
 
-To align all scientific fields with Scripture without forcing proof-texts onto technical parameters, BCEF separates two categories:
-
-- **Scriptural warrant** covers binding principles, moral standards, anthropological truths, and historical boundaries stated in Scripture (such as honest measurement, sustained order, and human image-bearing).
-- **Empirical specification** covers quantitative values, local physical mechanisms, and engineering parameters that Scripture does not dictate (such as reaction rates, clinical dosages, and material tolerances). Settle these through operational testing under §2.
+Scripture establishes principles, moral duties, truths about humanity, and historical boundaries, including honest measurement, sustained order, and the image of God. Use §2 to test quantities and mechanisms Scripture leaves unspecified, such as reaction rates, clinical doses, and material tolerances.
 
 ### 3.2 Ordinary meaning is the default
 
-Read Scripture according to the ordinary grammatical-historical meaning of its words in their original language, historical setting, and immediate, book, and canonical context. A figurative, typological, or poetic reading needs positive textual or contextual signals. Do not adopt a figurative reading only because the ordinary reading conflicts with an external historical model.
+Read the words in their ordinary grammatical and historical sense. Examine the original language, setting, passage, book, and canon. Figurative, typological, and poetic readings need positive textual or contextual grounds. Conflict with an external historical model alone cannot supply them.
 
 ### 3.3 Authorial intent
 
-Interpretation aims to recover what the human author intended to communicate under the superintendence of the divine author. Reader preference or later scientific models must not override authorial intent.
+Seek the human author's intended meaning under divine superintendence. Neither reader preference nor later scientific models override it.
 
 ### 3.4 Figurative and literal reference
 
@@ -91,39 +72,19 @@ Do not establish an interpretation in isolation when other passages constrain it
 
 ### 3.6 Chronology is a controlling constraint
 
-The 6,000-year chronology is a global historical boundary condition. Do not use external long-age reconstructions to force reinterpretation of an ordinary biblical historical statement.
+The approximate chronology in §1.2 binds every analysis. Distinguish its derivation from the explicit text. Do not use external long-age reconstructions to force reinterpretation of an ordinary biblical historical statement.
 
 ### 3.7 Observation can correct human interpretation
 
-Scripture is true, but human interpretation can err. A strong, repeatable observation can require you to reconsider a scriptural inference:
-
-$$
-\text{observation} \rightarrow \text{reconsider scriptural inference}, \qquad \text{observation} \not\rightarrow \text{Scripture is false}.
-$$
-
-When an apparent conflict occurs, audit both the scientific assumptions and the human interpretation of Scripture.
+Strong, repeatable observations can require correction of a human interpretation. Scripture remains true. Audit both the interpretation and the scientific assumptions (§13).
 
 ## 4. Creation as the absolute origin boundary
 
-Creation is the absolute origin boundary of the present physical creation:
-
-$$
-S(t_0) = S_{\text{created}}.
-$$
-
-Physics can describe how $S_{\text{created}}$ behaves after $t_0$. BCEF requires no prior physical state $S(t_0 - \Delta t)$, because no created physical history exists before $t_0$.
+At creation, $S(t_0) = S_{\text{created}}$. Physics can describe later behavior. No earlier physical state of this creation exists.
 
 ### 4.1 Creation is not accelerated natural formation
 
-> **Creation is not required to be an accelerated version of a natural process that would otherwise take millions or billions of years.**
-
-Suppose a model shows that process $P$ at observed rate $r$ needs two billion modeled years to produce state $X$. That result is a valid property of the model, not proof that $X$ has a two-billion-year history:
-
-$$
-\boxed{\text{That model cannot describe the actual origin of } X \text{ in BCEF.}}
-$$
-
-Do not invent a mechanism to compress a two-billion-year process into 6,000 years. First ask why anyone assumes process $P$ produced $X$ at all.
+Creation need not accelerate a natural process. Suppose process $P$ at observed rate $r$ requires two billion modeled years to produce $X$. That path cannot describe its actual origin under §1.2. Before proposing a faster process, ask what evidence shows that $P$ produced $X$ at all. Do not invent a mechanism to make it fit.
 
 ### 4.2 Mathematical back-extrapolation and ontological history
 
@@ -132,21 +93,11 @@ Do not invent a mechanism to compress a two-billion-year process into 6,000 year
 
 ### 4.3 Origin and subsequent behavior are separate
 
-> **Do not assume an observed mechanism created an entity only because it can modify that entity today. Origin claims need independent justification and must fit the creation boundary.**
-
-$$
-\text{mechanism modifies } X \not\Rightarrow \text{mechanism created } X, \qquad \text{law describes } X \not\Rightarrow \text{law generated } X.
-$$
+A mechanism that modifies $X$ today need not have produced it. A law that describes $X$ need not have generated it. Justify origin claims independently within §1.2.
 
 ## 5. Biblical historical boundaries
 
-BCEF does not assume uniform physical conditions across the 6,000-year history. Scripture records major events that set internal boundaries:
-
-$$
-\text{Creation} \rightarrow \text{Created State} \rightarrow \text{Fall} \rightarrow \text{Post-Fall State} \rightarrow \text{Flood} \rightarrow \text{Post-Flood State} \rightarrow \text{Babel} \rightarrow \cdots \rightarrow \text{Present} \rightarrow \text{Terminal Boundary} \rightarrow \text{New Creation}.
-$$
-
-> **Never project an observed condition backward across a relevant biblical boundary by assuming continuity.**
+Creation, the Fall, the Flood, and Babel mark successive boundaries before the present. The new creation follows the terminal boundary (§1.3). Justify continuity across each relevant event before projecting conditions backward. Assess effects by domain (§8).
 
 ### 5.1 The Fall
 
@@ -154,13 +105,7 @@ Genesis 3 records the Fall and curse. Romans 5:12 to 21 links sin and death to A
 
 ### 5.2 The Flood
 
-The global Flood (Genesis 6 to 9) is a major historical and environmental boundary. Do not project present environmental conditions smoothly across it:
-
-$$
-X_{\text{today}} \not\Rightarrow X_{\text{pre-Flood}} = X_{\text{today}}.
-$$
-
-Genesis mentions waters above the expanse (Genesis 1:6 to 8). The Flood account names the fountains of the great deep and the windows of heaven (Genesis 7:11 to 12, 8:2). A specific atmospheric water-canopy model is a model-dependent inference, not a direct textual statement. Keep it as a candidate model when useful, and require additional support for claims about pre-Flood pressure, temperature, or radiation.
+The global Flood (Genesis 6 to 9) marks a major environmental boundary. Present conditions alone cannot establish pre-Flood conditions. Genesis describes waters above the expanse (1:6 to 8), fountains of the great deep, and windows of heaven (7:11 to 12, 8:2). A water canopy remains a candidate model. Claims about pressure, temperature, or radiation need further support.
 
 ### 5.3 Babel
 
@@ -168,7 +113,7 @@ Babel (Genesis 11:1 to 9) sets a boundary for human language, population dispers
 
 ### 5.4 Miracles
 
-A biblical miracle is an actual historical event. Science can examine observable conditions before the event and lasting physical effects after it. The divine causal act need not reduce to a repeatable natural mechanism. Thus $S_{\text{before}} \xrightarrow{\text{divine action}} S_{\text{after}}$ need not reduce to $S_{\text{after}} = F(S_{\text{before}})$.
+Biblical miracles occurred. Science can examine conditions before a miracle and lasting effects afterward. The divine act need not follow a repeatable natural process (§7.3).
 
 ---
 
@@ -176,85 +121,67 @@ A biblical miracle is an actual historical event. Science can examine observable
 
 ## 6. Dual epistemic pipelines
 
-Statements called "observations" often hide calibration models or historical assumptions. BCEF separates claims into two parallel pipelines. Both include a corrigible human step.
+Track both sources of knowledge. Human interpretation can err in either.
 
 ### 6.1 Revealed pipeline (divine testimony)
 
-1. **Scriptural text:** God's revealed Word, accepted as true and authoritative (§1.1), even without human eyewitnesses.
-2. **Exegetical interpretation (corrigible):** Human analysis of the text under §3.
-3. **Established biblical warrant or boundary:** The resulting theological, ethical, or historical constraint.
+Start with the authoritative text (§1.1). Interpret it under §3. State the resulting theological, ethical, or historical constraint and identify the human inference.
 
 ### 6.2 Empirical pipeline (human observation and inference)
 
-1. **Human empirical observation:** Direct or near-direct data, including instrument readings, images, counts, measured positions, spectra, lab results, and repeatable events.
-2. **Calibrated measurement:** Raw observations converted through an explicit procedure and calibration model. Keep material calibration assumptions visible.
-3. **Derived physical quantity:** Values calculated from measurements using a physical model (such as inferred mass, distance, temperature, or composition).
-4. **Physical interpretation:** An explanation of observations or derived quantities under stated physical assumptions.
-5. **Out-of-domain extrapolation or historical reconstruction:** A state, forecast, transferred effect, or past sequence inferred outside directly tested conditions.
+1. **Observation.** Record readings, images, counts, positions, spectra, laboratory results, or repeatable events.
+2. **Calibration.** Identify the procedure, model, and material assumptions that convert readings to measurements.
+3. **Derived quantity.** State the model used to calculate mass, distance, temperature, composition, or another quantity.
+4. **Physical interpretation.** Explain the findings under stated physical assumptions.
+5. **Extrapolation or reconstruction.** Identify any state, forecast, transferred effect, or history inferred beyond tested conditions (§7.2).
 
-$$
-\boxed{\text{measurement} \neq \text{interpretation} \neq \text{extrapolation / historical reconstruction}}
-$$
-
-Never promote an interpretation, extrapolation, or historical reconstruction to an empirical observation because it is widely accepted.
+Trace each inference to its inputs. Check whether disputed assumptions shaped sampling, calibration, or analysis. Recalculate affected results where possible. Otherwise state the dependency and uncertainty. Widespread acceptance cannot turn an inference into an observation.
 
 ## 7. Epistemic access and out-of-domain extrapolation
 
 ### 7.1 Three-tier epistemic access spectrum
 
-1. **Experimental-operational:** Controlled, repeatable intervention in the present. This domain has the highest testability and primary research priority.
-2. **Observational-present:** Ongoing present processes measured without experimental control (such as meteorology, epidemiology, ongoing astrophysics, and seismology). This domain relies on sampling, confounder controls, and instrument models.
-3. **Historical-reconstructive:** Unrepeatable past states inferred from present traces (such as origins cosmology, paleontology, and historical geology). This domain has the highest sensitivity to assumptions.
+Classify each component by how the evidence was obtained. Assess its reliability separately.
+
+1. **Experimental-operational.** Controlled, repeatable interventions have first research priority and allow direct tests of intervention effects.
+2. **Observational-present.** Measure ongoing processes without intervention, as in meteorology, epidemiology, astrophysics, or seismology. Check sampling, confounding, and instrument models.
+3. **Historical-reconstructive.** Infer unrepeatable past states from present traces, as in historical geology, origins cosmology, or paleontology. Check how alternative histories fit the same traces.
 
 ### 7.2 General out-of-domain extrapolation
 
-Historical reconstruction is one case of extrapolating beyond tested conditions. Scientific claims extrapolate across four axes:
+Identify each transfer beyond tested conditions.
 
-1. **Temporal-backward:** Inferring unobserved past states.
-2. **Temporal-forward:** Forecasting future states over unvalidated horizons.
-3. **Scale or system transfer:** Extending lab-to-field, in-vitro-to-human, or small-sample-to-population results.
-4. **Regime transfer:** Applying a calibrated model outside its tested parameter space.
+- **Backward in time.** Reconstruct unobserved states. Even within a tested domain, check whether different starting states could yield the same record.
+- **Forward in time.** Predict beyond validated horizons.
+- **Scale or system.** Transfer from laboratory to field, cells to people, or sample to population.
+- **Regime.** Apply a model outside its tested parameter range.
 
-Every extrapolation depends on an assumption vector $A_{\text{extrapolation}}$ covering initial conditions, continuity, rates, environment, regime invariance, model selection, and intervening events:
-
-$$
-O_{\text{observed}} + L_{\text{local}} + A_{\text{extrapolation}} \rightarrow C_{\text{candidate}} \qquad \text{not} \qquad O_{\text{observed}} + L_{\text{local}} \rightarrow C_{\text{fact}}.
-$$
-
-Changing $A_{\text{extrapolation}}$ changes $C_{\text{candidate}}$ without changing $O_{\text{observed}}$ or $L_{\text{local}}$. Any extrapolated conclusion stays conditional unless independently established.
+List assumptions $A_{\text{extrapolation}}$ about initial conditions, continuity, rates, environment, regime stability, model choice, and intervening events. Vary disputed assumptions over justified alternatives. Identify which changes affect the verdict. Different assumptions can yield different conclusions from the same observations and local laws. Each extrapolation remains conditional unless independently established.
 
 ### 7.3 Biblical history and experimental reproducibility
 
-BCEF accepts a biblical historical event as fact even when it cannot be reproduced now:
-
-$$
-\text{not reproducible} \not\Rightarrow \text{not historical}.
-$$
-
-This rule includes miracles. A miracle may occur again, but repetition is not necessary for the original event to be true.
+God's testimony establishes biblical events (§1.1). A miracle may recur. Its historical truth requires no repetition.
 
 ## 8. Laws, constants, initial conditions, and boundary events
 
-Keep these four categories separate:
-
-- **Operational laws** are repeatably observed relationships in tested domains. They govern transitions $S_t \rightarrow S_{t+\Delta t}$ within their justified domain, but they do not prove every present state arose by running those laws backward indefinitely.
-- **Physical constants** (such as $c$, $G$, particle masses, and coupling constants) are measured values within uncertainty under current conditions. Claims about past values need separate evidence. Do not invoke changing constants only to rescue an incompatible model. In relativity, $c$ is the invariant causal speed of spacetime structure, and writing $c=1$ is a unit convention.
-- **Created initial conditions** ($S(t_0) = S_{\text{created}}$) are valid starting states established by God and require no derivation from an earlier natural state.
-- **Boundary events** (the Fall, Flood, Babel, and miracles) can break continuity assumptions in specific domains. Evaluate their relevance case by case instead of assuming universal impact.
+- **Operational laws** describe repeatable transitions within tested conditions. They cannot establish an indefinite past by themselves.
+- **Physical constants.** State units, conditions, and uncertainty for measured quantities. Justify past values independently. Never vary constants solely to rescue a model. In relativity, $c$ sets the invariant causal speed. Writing $c=1$ selects units.
+- **Created initial conditions** require no prior natural state (§4).
+- **Boundary events** may interrupt continuity in relevant domains (§5). Justify each proposed effect.
 
 ## 9. Certainty and claim classification
 
-Assign every evaluated proposition one epistemic class:
+Classify each proposition by its warrant. State the source, scope, and uncertainty separately. When several grounds support one proposition, record each ground without counting shared evidence twice.
 
-| Class | Definition | Notes |
-| --- | --- | --- |
-| `C1` Revealed fact | Explicitly established by Scripture (Creation, Fall, Flood, Babel, biblical miracles). | Includes the 6,000-year chronology as a binding premise derived from Genesis 5 and 11. |
-| `C2` Observed fact | Directly measured, experimentally observed, or historically witnessed in created history. | Differs from C1 by source of knowledge, not by being less factual. |
-| `C3` Strong inference | Follows closely from C1 or C2 facts and established logical or physical relationships. | Requires few substantive assumptions. |
-| `C4` Model-dependent inference | Depends materially on assumptions about initial conditions, continuity, rates, regime invariance, or model choice. | Most historical reconstructions and derived parameters belong here. |
-| `C5` Speculation | Logically possible but insufficiently established. | Do not treat as operational or historical fact. |
+| Class | Decision rule |
+| --- | --- |
+| C1 Revealed fact or binding premise | Mark **explicit** for what Scripture directly establishes, including biblical historical events. Mark **derived premise** for the adopted chronology (§1.2). Both bind this analysis. |
+| C2 Observed fact | State exactly what was measured, witnessed, or recorded. Identify the observer and distinguish a report from what it asserts. |
+| C3 Strong inference | The conclusion follows from C1 or C2 through established relationships and remains stable under justified alternatives. State any material assumptions. |
+| C4 Model-dependent inference | Identify the model and the assumption or model choice on which the conclusion materially depends. |
+| C5 Speculation | A possible explanation lacks sufficient support. Identify what would test it. |
 
-> [!WARN] **Admissibility is a separate gate:** A model can be mathematically coherent yet historically or scripturally inadmissible. For example, a simulation can need eight billion modeled years, while the 6,000-year boundary excludes eight billion years of actual history.
+C1 and C2 distinguish sources. Confidence in a reading depends on its reliability. Classify the warrant for an inference separately from its admissibility (§14). When the proposition or evidence is missing, record what is unknown. Do not invent a hypothesis to classify it.
 
 ---
 
@@ -262,23 +189,23 @@ Assign every evaluated proposition one epistemic class:
 
 ## 10. Three-tier scriptural alignment
 
-Every scientific and historical claim must align with Scripture. No empirical field is autonomous from God's Word. Check claims across three ordered tiers:
+All empirical fields answer to Scripture. Record each applicable check once.
 
-1. **Tier 1, epistemic and metaphysical alignment (always active):** Check whether the claim and its methods meet §2 standards (sustained order without closed naturalism, honest calibration, independent corroboration, adversarial testing, and disclosed uncertainty).
-2. **Tier 2, domain and anthropological alignment (active when touched):** Check compatibility with biblical teaching on human nature, moral agency, stewardship, design, and ethics (in fields such as medicine, psychology, sociology, economics, and artificial intelligence).
-3. **Tier 3, historical and physical boundary alignment (active when crossed):** Check compatibility with biblical chronology and boundary events (§§1.2, 4, 5).
+1. **Tier 1, always.** Apply §2, including sustained order without assuming a closed natural system. Record method findings under §11.
+2. **Tier 2, when relevant.** Check biblical teaching on human nature, agency, stewardship, design, and ethics. Distinguish misconduct from evidence against a claim.
+3. **Tier 3, when crossed.** Identify chronology and relevant historical or physical boundaries (§§1, 4, 5). Decide compatibility at §14B.
 
 ## 11. Operational and statistical criteria
 
-To compare competing scientific claims and models, run five operational audits grounded in §2:
+Before these five audits, check whether the premises support the conclusion. Identify any invalid step and its effect. A failed argument leaves independent support intact. Mark inapplicable checks and explain why.
 
 | Audit | Standard | Section 2 link |
 | --- | --- | --- |
 | Measurement and calibration | Separate raw data from calibration, preprocessing, and derived values. Confirm units and baselines stay fixed and transparent. | §2.4 |
-| Causal and correlational tier | Separate interventional causation (controlled experiments) from observational association. Do not state correlations as causes. | §2.3 |
-| Statistical and replication rigor | Examine effect size, error bounds, confounder controls, pre-registration, and independent replication. | §2.5, §2.7 |
+| Causal and correlational tier | Separate association from causation. Specify the intervention, comparison, population, outcome, time, and assumptions needed to identify an effect. Prefer controlled tests. Association alone is insufficient. | §2.3 |
+| Statistical and replication rigor | Check effect measures, baseline risks where relevant, uncertainty, confounding, selection, missing data, multiple tests, preregistration, and replication. | §2.5, §2.7 |
 | Predictive risk and falsifiability | Prefer models that survive risky out-of-sample predictions over models kept alive by post-hoc parameter tuning. | §2.3, §2.6 |
-| Evidence independence | Confirm corroboration rests on independent datasets and methods, not one dataset, shared simulation codebase, or circular citation chain. | §2.5 |
+| Evidence independence | Trace shared data, instruments, code, assumptions, and citations. Credit each analysis only for what it independently tests. | §2.5 |
 
 ## 12. Model management
 
@@ -286,7 +213,7 @@ Keep models subordinate to revealed facts, reliable observations, and establishe
 
 ### 12.1 Preferred-model rule
 
-Prefer the model that meets BCEF premises and §11 rules and explains the most reliable data. It must need the fewest unsupported assumptions, ad hoc exceptions, and extra parts. Best fit means overall adequacy under these limits, not the shortest summary.
+Compare models on the same question and evidence after §14 A through D. Prefer greater reliable coverage with fewer unsupported assumptions, exceptions, and unnecessary parts. Weigh assumptions by their support and impact on the result. If tradeoffs prevent a justified ranking, keep all viable models unranked. Name a test that could separate them, if available.
 
 ### 12.2 Keep alternatives
 
@@ -294,7 +221,7 @@ Record every viable model even when one is preferred. Allow models to be kept, m
 
 ### 12.3 Unknown is permitted
 
-If no adequate physical model exists, record the relationship as unresolved:
+When evidence cannot distinguish alternatives, record what remains unknown. For an unexplained physical link, use:
 
 > **Scripture establishes event $E$, observation establishes condition $O$, and the physical link between them is not currently known.**
 
@@ -317,40 +244,36 @@ Do not invent mechanisms only to close an explanatory gap.
 
 ## 13. Apparent conflict procedure
 
-Under §6, genuine conflict never occurs between Scripture and raw observation. Apparent conflicts occur between human exegesis (§6.1) and human empirical inference or extrapolation (§6.2). When a scientific conclusion appears to conflict with Scripture, follow these steps:
+Scripture and genuine observation agree. When an apparent conflict arises, use the record from §15.
 
-1. Decompose the scientific claim through all five layers of §6.2 to isolate raw observations from calibration, derived values, and extrapolation.
-2. List the operational laws, initial conditions, continuity or regime-transfer assumptions, and intervening historical assumptions ($A_{\text{extrapolation}}$).
-3. Identify the relevant biblical warrant or historical constraint, separating explicit text from human inference (§3.7).
-4. Mark the exact point where the incompatibility appears.
-5. If an empirical assumption fails, revise the model and keep the raw data. If a human exegetical inference fails, correct the exegesis. If tension remains, record the conflict as unresolved.
-
-> **Preserve empirical data. Expose every assumption required to turn that data into a claim about unobserved regimes or unobserved history.**
+1. Check all five empirical layers (§6.2), laws, starting conditions, transfers, and intervening events (§§7 to 8).
+2. Separate the biblical text from human inference (§3). Locate the exact incompatible statements.
+3. Correct faulty exegesis, measurement, calibration, or modeling. Preserve original records and flag errors. Reassess dependent conclusions. Record any remaining tension as unresolved.
 
 ## 14. Model admissibility test
 
-Test candidate models against five gates in order:
+Apply gates to each claim or model use. Reuse findings from §§10 and 11. Justify each result (pass, fail, unresolved, or inapplicable).
 
-A. **Biblical admissibility:** Check all applicable tiers of §10 (Tier 1 always, Tier 2 when touched, Tier 3 when crossed). If the model fails, reject it as a description of actual reality or history.
-B. **Temporal admissibility:** For historical claims, check that the process fits inside the 6,000-year chronology and respects biblical boundaries. If not, reject it as actual history.
-C. **Empirical compatibility:** Check that the model accounts for reliable observations. If not, revise or reject it.
-D. **Operational and statistical compatibility:** Check §11 criteria and confirm the model does not contradict repeatable science in tested regimes without specific justification.
-E. **Comparative model quality:** After a model passes A to D, compare viable models by explanatory coverage, assumption cost, and simplicity.
+A. **Biblical.** Exclude claims contradicting established scriptural teaching (§10). Assess chronology at B, evidence and conduct at D.
+B. **Temporal.** Exclude histories incompatible with the available interval or relevant boundaries (§§1, 4, 5). Leave borderline cases unresolved if precision is insufficient. Retain valid conditional calculations.
+C. **Empirical.** Compare predictions with reliable observations within scope, allowing for uncertainty. Revise or reject contradicted models. Missing tests leave compatibility unresolved.
+D. **Operational.** Check methods (§11), conduct (§10), and consistency with tested science. Flag invalid evidence and withhold unsupported conclusions. Record ethical violations separately. Method failure alone cannot disprove a claim.
+E. **Comparison.** Rank only models passing all applicable gates A–D (§12). Ranking is optional.
+
+If a gate fails, locate the conflict, reassess dependent claims, and review independent findings. Preserve reliable findings, useful methods, and valid conditional results with their assumptions. A study may yield no reliable findings.
 
 ## 15. Claim-evaluation procedure
 
-Evaluate any scientific or historical claim in this order:
-
-1. State the claim precisely.
-2. Identify its epistemic access tier (§7.1).
-3. Decompose the claim into raw observations, calibrated measurements, derived quantities, physical interpretations, and extrapolations (§6.2).
-4. List all invoked operational laws, initial conditions, and $A_{\text{extrapolation}}$ assumptions (§§7.2, 8).
-5. Run the Three-Tier Scriptural Alignment check (§10), checking biblical boundaries and the 6,000-year domain if Tier 3 applies.
-6. Run the five Operational and Statistical Audits (§11).
-7. Classify each component as `C1` to `C5` (§9). Keep valid `C2` and `C3` components even if an extrapolated conclusion fails.
-8. Run the Model Admissibility Test (§14).
-9. Record viable alternatives, select the preferred model without promoting it to fact, and log any unresolved conflict (§§12, 13).
-10. Before investing further effort in historical reconstruction, check whether it yields present scientific value (§16).
+1. State each claim separately. Include findings beyond the authors’ main argument.
+2. Identify access (§7.1).
+3. Record scriptural warrant (§6.1) and distinguish applicable empirical layers (§6.2).
+4. List laws, initial conditions, and extrapolation assumptions (§§7.2, 8).
+5. Check applicable scriptural tiers, chronology, and boundaries (§10).
+6. Check reasoning and run applicable audits (§11).
+7. Hold BCEF’s axioms fixed. Vary disputed empirical, interpretive, and modeling assumptions (§7.2). Identify what remains supported and classify each component (§9).
+8. Apply gates A–E (§14). State each verdict and what could change it.
+9. Record alternatives, preferences, and unresolved conflicts (§§12–13). Preference establishes no fact.
+10. Report retained findings, useful methods, anomalies, and testable questions. Cite figures, tables, or passages. Apply §16 to follow-up.
 
 ## 16. Research priority rule
 
@@ -365,34 +288,21 @@ Record speculative reconstructions (such as pre-Flood details or long-timescale 
 
 ## 17. Scientific consensus and motive
 
-Mainstream scientific consensus conflicts with a 6,000-year chronology in cosmology, geology, and evolutionary biology, and it can overstate certainty in operational fields. That conflict is between models and interpretations. It does not establish the personal motive of any scientist. Evaluate claims by separating data, calibration, assumptions, independent corroboration, and extrapolation instead of assigning motives to researchers.
+Apply the same scrutiny to claims that support or challenge BCEF. Identify where an assumption affects the result. Preserve contrary evidence. Agreement cannot establish certainty by itself, and disagreement cannot establish motive.
 
 ## 18. Quick reference rules
 
-| # | Governing rule | Section |
-| --- | --- | --- |
-| 01 | Scripture is true and authoritative. God's testimony suffices for biblical history. Human exegesis stays corrigible. | §1.1, §3 |
-| 02 | Present creation is about 6,000 years old with finite bounds $[t_0, t_e)$. No actual physical history precedes $t_0$. | §1.2, §1.3 |
-| 03 | Every scientific claim aligns with Scripture across Tiers 1, 2, and 3. Separate Scriptural Warrant from Empirical Specification. | §2, §3.1, §10 |
-| 04 | Creation is not accelerated natural formation. Origin and subsequent behavior are separate questions. | §4 |
-| 05 | Never assume continuity across the Fall, Flood, Babel, or recorded miracles. | §5 |
-| 06 | Keep raw observation, calibrated measurement, derived quantity, interpretation, and extrapolation strictly separate. | §6 |
-| 07 | Expose $A_{\text{extrapolation}}$ on all backward, forward, scale, and regime projections. Never turn model time into actual age. | §7, §21 |
-| 08 | Prefer controlled tests, transparent calibration, independent replication, and risky predictions over consensus. | §2, §11, §17 |
-| 09 | Preserve raw data when resolving conflicts. Keep viable models, and accept "unknown" without inventing mechanisms. | §12, §13 |
-| 10 | Give present operational science top research priority. Treat celestial light mechanisms as models unless Scripture or data establishes them. | §16, §20 |
+- **Premises and interpretation** (§§1 to 3). Trust God's testimony. Check human readings and test empirical details.
+- **Origins and boundaries** (§§4 to 5, 8, 21). Justify continuity. Distinguish behavior from origin and model time from history.
+- **Evidence** (§§6 to 11, 17). Separate the five layers. Expose assumptions, classify each claim, and check independent support.
+- **Decisions** (§§12 to 16). Review every claim under §15. Report what survives and what merits testing. Allow unknowns.
+- **Celestial models** (§§20, 23.2). Purpose alone establishes no mechanism.
 
 ## 19. When to apply
 
-Apply BCEF in these tasks:
+Use BCEF for empirical, statistical, causal, and predictive claims, measurement and replication audits, origin and boundary questions, model comparison, apparent conflicts, and historical research priorities. Use §10 to determine which tiers apply.
 
-- Evaluate empirical, statistical, causal, or predictive claims under Tiers 1 and 2.
-- Audit measurement integrity, calibration, or independent replication.
-- Evaluate origin claims, long-timescale models, or extrapolations across biblical boundaries.
-- Compare competing models or resolve apparent conflicts between observation and human exegesis.
-- Decide whether a historical speculation has present scientific value.
-
-Topic-specific analyses and domain modules must cite BCEF and keep their model assumptions subordinate to its premises and certainty classes.
+Domain analyses and modules must cite BCEF and respect its premises and classifications.
 
 > [!NOTE] **Human accountability:** Rule enforcement and epistemic accountability belong to the human evaluator. Automated tools or AI systems can assist in drafting analyses, but they do not enforce BCEF constraints or accept correction.
 
@@ -404,25 +314,25 @@ Topic-specific analyses and domain modules must cite BCEF and keep their model a
 
 ### 20.1 Heavenly lights have an Earth-directed purpose
 
-Genesis 1:14 to 18 gives the heavenly lights an Earth-directed purpose. They separate day from night, give light on Earth, and mark signs, seasons, days, and years. BCEF treats this relation to Earth as intentional, not accidental. Because the text does not specify the complete physical mechanism of light propagation, mechanistic explanations remain candidate models unless separately established.
+God appointed the lights to separate day from night, illuminate Earth, and mark signs, seasons, days, and years (Genesis 1:14 to 18). This intentional purpose leaves propagation mechanisms open to separate investigation.
 
 ### 20.2 Celestial visibility can be temporally ordered
 
-Genesis 1:14 assigns heavenly lights a role as signs. BCEF does not require every celestial light to be visible from Earth at every moment. A light can become observable at an appointed time to fulfill a sign-purpose (compare Matthew 2:1 to 10). That passage establishes a timed sign without specifying photon propagation, emission date, or a distant-light model.
+A light may appear at an appointed time. Continuous visibility of every light is unnecessary. Matthew 2:1 to 10 records a timed sign without specifying propagation, emission date, or a distant-light model.
 
 ### 20.3 Partial simultaneous visibility
 
-Better instruments can detect faint light already reaching Earth, so present non-detection does not prove non-existence. Additional light may also become visible only when its appointed purpose requires it. BCEF does not equate currently observable with all that exists. Genesis 1:14 to 18 does not specify whether material extent exists beyond everything humans will ever observe, so any unobservable extent stays unresolved.
+Improved instruments may detect light already arriving. Other light may become visible at its appointed time. Non-detection alone cannot establish absence. Genesis 1:14 to 18 leaves any extent beyond all possible human observation unresolved.
 
 ## 21. Long-timescale models
 
-A model requiring millions or billions of years cannot describe actual history in BCEF. Separate these two statements:
+**Never convert a modeled duration into an actual age.** BCEF excludes millions or billions of years of actual past history (§1.2).
 
 > [!WARN] **Historically inadmissible:** Process $P$ ran continuously for two billion years and produced $X$.
 
 > [!NOTE] **Permissible conditional model:** Under model $M$, process $P$ at rate $r$ requires about two billion modeled years to produce $X$ from assumed precursor $S_0$.
 
-A long-timescale model has value only when it clarifies present behavior, yields a testable result, solves a present problem, or separates viable models. Never convert a modeled duration into an actual age.
+**Example.** Suppose researchers attribute beak shape differences between two bird populations to millions of years of evolution. Audit sampling, measurements, and analysis. Retain supported differences. Exclude the claimed duration as history. Treat rates calculated from it as conditional. Assess the mechanism separately. Do the differences persist after accounting for body size?
 
 ## 22. Working metaphysical hypothesis
 
@@ -436,48 +346,36 @@ The statement below is a corrigible working model (`C4` or `C5`, subject to §§
 
 ### 23.1 Spiral galaxies
 
-Represent a present spiral galaxy as $G_{\text{now}}$. A conventional reconstruction proposes:
-
-$$
-G_{\text{precursor}} \xrightarrow[\text{billions of years}]{\text{gravity + gas dynamics + star formation}} G_{\text{now}}.
-$$
-
-BCEF replaces that inadmissible origin claim with:
-
-$$
-G_{\text{created}} \xrightarrow[\leq 6000\text{ years}]{\text{actual subsequent history}} G_{\text{now}}.
-$$
-
-A created galaxy can begin with spiral structure, stellar populations, orbital organization, chemical composition, and magnetic fields already intact. Primary operational questions focus on how the galaxy behaves today and what changes can occur within 6,000 years.
+Distinguish the observed pattern from the inferred source state (§23.2). A reconstruction requiring billions of years of gravity, gas dynamics, and star formation fails §1.2 as actual history. The chronology alone leaves the initial structure unknown. A galaxy could begin with spiral structure, stellar populations, orbital organization, chemical composition, and magnetic fields. Study present behavior and changes possible within the available history.
 
 ### 23.2 Distant light and timed signs
 
-Distant light is one application of §20, not BCEF's organizing problem. Under the 6,000-year chronology, ordinary propagation at the measured vacuum causal speed $c$ cannot produce a multi-million-year or multi-billion-year photon travel history. In relativity, $c$ sets invariant causal structure, and photons travel at that limit in vacuum. Evaluate two questions separately:
+Apply §20. In relativity, photons travel locally at $c$ in vacuum. Separate two questions.
 
-- **Q1 (Origin-history):** How long has the arriving light existed as actual physical history? BCEF excludes multi-million-year travel histories but does not fix the exact age of a specific signal. Derived spatial distance remains useful when its §6.2 calibration assumptions stay explicit.
-- **Q2 (Correspondence):** Which state of the source does the arriving signal represent?
+- **Q1. How old is the signal?** Specify the clock and frame used for elapsed history. BCEF excludes millions or billions of actual years without fixing a signal's age. State the assumptions behind any derived distance (§6.2).
+- **Q2. Which source state does it represent?** Light available on Day 4 belonged to created history (C3). Exact correspondence with every source feature then (current-state-on-Day-4) requires further argument (C4).
 
-Day-4 light belonged to the actual created state with no pre-creation history (`C3`). Claiming that every received feature matched the distant object's exact state on Day 4 (`current-state-on-Day-4`) requires an extra argument (`C4`). A literally unchanging Day-4 image fails to explain changing signals, though a created field could carry an ordered sequence. Observed variation shows change in the received record, not necessarily the source's state today.
+A changing record excludes a literally fixed received image. A created field could carry an ordered sequence. Variation alone cannot establish present correspondence.
 
 | Candidate model | Class & status | Notes |
 | --- | --- | --- |
-| Current-state-today (project owner's preferred view) | `C4`, retained candidate | Arriving information represents the source's current state today. Preference does not establish comparative superiority or complete §14 tests. |
+| Current-state-today (project owner's preferred view) | `C4`, retained candidate | Arriving information represents the source’s current state. Define simultaneity and the physical correspondence rule. Owner preference supplies no §14 ranking. |
 | Authored time-varying record or created light field | `C4`, retained candidate | Authorship describes how a record is set, while correspondence describes what it represents. These are not mutually exclusive. |
-| Temporally ordered arrival, synchronization, or causal-geometry models | `C4`, retained candidate | Alters coordinate distance versus elapsed history, or sets non-ordinary initial conditions. Ordinary propagation during created history is also permitted if it passes §14. |
-| Incomplete physical understanding | Unresolved | Permitted under §12.3. All broad candidates remain unresolved in compatibility and comparative ranking pending §12.4 registry audits. |
+| Temporally ordered arrival, synchronization, or causal-geometry models | `C4`, retained candidate | Specify geometry, initial conditions, or arrival rules. Distinguish coordinate changes from changes in observable predictions. Ordinary propagation during created history is also permitted if it passes §14. |
+| Incomplete physical understanding | Unresolved | Permitted under §12.3. C4 labels describe conditional model claims. Compatibility and ranking remain unresolved pending §12.4 audits. |
 
-Improved instruments detect light already reaching Earth (§20.3), so a new detection proves neither first arrival nor `current-state-today` correspondence. The finite duration of creation selects no specific light model. BCEF adopts no 2,000-year phase scheme, no 7,000-to-10,000-year duration cap, and no near-endpoint prediction. The terminal boundary stays undated (§1.3).
+A new detection alone establishes neither first arrival nor present correspondence (§20.3). Compare what each model predicts for repeated observations of a variable source. If predictions coincide, those observations cannot select a model. The finite duration of creation selects no specific light model. BCEF adopts no 2,000-year phase scheme, no 7,000-to-10,000-year duration cap, and no near-endpoint prediction. The terminal boundary stays undated (§1.3).
 
 ### 23.3 Pre-Flood environment
 
-Do not assume present atmospheric or environmental conditions match pre-Flood conditions (§5.2). Develop a pre-Flood model only when it explains a present observation, clarifies a biblical consequence, solves a present problem, or separates competing models (§16). Keep the water-canopy model as a candidate model, not a revealed fact.
+Apply §5.2 to atmospheric and environmental continuity and the water-canopy hypothesis. Pursue a reconstruction only for one of the four purposes in §16.
 
 ### 23.4 General operational science (observational nutrition study)
 
-> [!CARD] **Claim:** "A 10-year observational cohort study shows consuming Food X increases mortality by 25%, proving Food X causes premature death."
+> [!CARD] **Hypothetical claim.** “A 10-year observational cohort study shows consuming Food X increases mortality by 25%, proving Food X causes premature death.”
 >
-> - Epistemic access tier (§7.1): Observational-present (non-interventional).
-> - Decomposition (§6.2): Raw data (`C2`) are self-reported food questionnaires and death-registry counts. The 25% figure is a derived hazard ratio (`C4`) sensitive to covariate choices. "Causes premature death" is a causal extrapolation (`C5`).
-> - Three-tier alignment (§10): Tier 1 fails measurement integrity if recall surveys are treated as exact intake (§2.4) and fails adversarial examination if healthy-user confounders stay unaddressed (§2.6). Tier 2 touches human health and stewardship, where overstated causal claims violate truthfulness. Tier 3 is not crossed.
-> - Operational audit (§11): Fails the causal-versus-correlational check. Require absolute risk difference, confidence intervals, and independent randomized trials (§2.3, §2.5).
-> - Verdict (§9): Keep questionnaire and registry counts as noisy `C2` data, classify the hazard ratio as `C4`, and reject the causal claim as unsupported `C5` speculation until controlled trials confirm it.
+> - **Access and data.** Observational-present. If verified, questionnaire responses and registry entries are C2 records. Check recall, exposure classification, and outcome ascertainment.
+> - **Estimate.** The wording leaves the measure unspecified. Request the comparison group, time window, baseline and absolute risks, effect measure, uncertainty, and analysis. A hazard ratio of 1.25 would not establish a 25% rise in ten-year risk.
+> - **Alignment.** Tier 1 requires honest measurement and alternative explanations. Tier 2 concerns health and truthful communication. Tier 3 does not apply.
+> - **Audit.** Check confounding, selection, missing records, model sensitivity, and independent tests. Specify how the comparison would isolate the effect of Food X. Prefer independent controlled trials where feasible.
+> - **Verdict.** The summary does not establish causation. Classify a verified model-sensitive association as C4. The causal hypothesis remains C5 on this record. Reassess if stronger evidence addresses the competing explanations.

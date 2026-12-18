@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Build docs/index.html from docs/biblical-creation-epistemic-framework.md.
+"""Build the HTML reader and skill references 01–05 from the BCEF Markdown.
 
 Zero external dependencies (Python 3.8+ standard library only).
 Usage:
     python3 docs/build.py
+    python3 docs/build.py input.md [output.html]  # HTML only
 """
 
 from __future__ import annotations
@@ -273,6 +274,52 @@ def parse_frontmatter(text: str):
     return meta, text
 
 
+def release_label(version: str) -> str:
+    match = re.fullmatch(r"(\d{4})(\d{2})(\d{2})-phase(\d+)(?:-.+)?", version)
+    if not match:
+        return version
+    year, month, day, phase = match.groups()
+    return f"Phase {phase} ({year}-{month}-{day})"
+
+
+# Reference 06 is a separate fallacy catalog, not a section of the specification.
+REFERENCE_GROUPS = (
+    ("01_foundations", "Foundations", 0, 5),
+    ("02_epistemic_engine", "Epistemic engine", 6, 9),
+    ("03_procedures_and_governance", "Procedures and governance", 10, 19),
+    ("04_cosmology_and_long_timescales", "Cosmology and long-timescale models", 20, 22),
+    ("05_worked_examples", "Worked examples", 23, 23),
+)
+
+
+def build_references(md_path: Path, directory: Path) -> None:
+    """Copy each section once. Section zero is the introduction."""
+    meta, body = parse_frontmatter(md_path.read_text(encoding="utf-8"))
+    sections = []
+    for block in re.split(r"(?m)(?=^## )", body)[1:]:
+        heading = block.splitlines()[0]
+        if heading.startswith("## Part "):
+            continue
+        expected = f"## {len(sections)}. " if sections else "## Introduction"
+        if not heading.startswith(expected):
+            raise ValueError(f"Expected {expected!r}, got {heading!r}")
+        sections.append(re.sub(r"\n---\s*\Z", "", block).strip())
+
+    if len(sections) - 1 != REFERENCE_GROUPS[-1][3] or str(len(sections) - 1) != meta["sections"]:
+        raise ValueError("Check the section count in the source and REFERENCE_GROUPS")
+
+    directory.mkdir(parents=True, exist_ok=True)
+    label = release_label(meta["version"])
+    for slug, title, start, end in REFERENCE_GROUPS:
+        content = "\n\n".join(sections[start:end + 1])
+        path = directory / f"bcef_reference_{slug}.md"
+        path.write_text(
+            f"# BCEF reference {slug[:2]} — {title}\n\n{label}\n\n{content}\n",
+            encoding="utf-8",
+        )
+        print(f"Built {path}")
+
+
 def render_inline(text: str, is_table_first_col: bool = False) -> str:
     # Protect inline math $...$ and inline code `...` before escaping HTML
     tokens = []
@@ -294,6 +341,8 @@ def render_inline(text: str, is_table_first_col: bool = False) -> str:
     text = re.sub(r"(?<!\$)\$(?!\$)(.+?)(?<!\$)\$(?!\$)", repl_math, text)
     text = re.sub(r"`([^`]+)`", repl_code, text)
     text = html.escape(text, quote=False)
+    if is_table_first_col:
+        text = re.sub(r"^(C[1-5])(?= )", r'<span class="badge">\1</span>', text)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"\*(.+?)\*", r"<em>\1</em>", text)
 
@@ -441,7 +490,7 @@ def build(md_path: Path, out_path: Path) -> None:
     meta, body = parse_frontmatter(raw)
 
     title = meta.get("title", "Biblical Creation Epistemic Framework (BCEF)")
-    version = meta.get("version", "20261123-phase2-ste80")
+    version = meta.get("version", "")
     timezone = meta.get("timezone", "UTC-08:00")
     sec_count = meta.get("sections", "23")
     desc = meta.get("description", "")
@@ -527,11 +576,7 @@ def build(md_path: Path, out_path: Path) -> None:
             )
         toc_html_parts.append('<ul class="toc-list">\n' + "\n".join(lis) + "\n</ul>")
 
-    tag_short = version.split("-")[0]
-    if len(tag_short) == 8 and tag_short.isdigit():
-        tag_label = f"Phase 2 ({tag_short[:4]}-{tag_short[4:6]}-{tag_short[6:]})"
-    else:
-        tag_label = version
+    tag_label = release_label(version)
 
     final_html = f"""<!DOCTYPE html>
 <html lang="en" data-theme="light">
@@ -580,7 +625,7 @@ def build(md_path: Path, out_path: Path) -> None:
         {sky_chart()}
         <div class="eyebrow">Scripture, observation, and inference</div>
         <h1>{html.escape(h1_title).replace(" Epistemic", "<br>Epistemic")}</h1>
-        <p>BCEF starts with the authority of Scripture. Use it to evaluate scientific and historical claims.</p>
+        <p>Start with Scripture. Evaluate each claim independently and preserve reliable evidence, whatever the authors conclude.</p>
         <div class="actions">
           <a href="#s15">Evaluate a claim {icon("M4 12h16m-6-6 6 6-6 6")}</a>
           <a href="#s23">Worked examples {icon("M5 19 19 5M6 5h13v13")}</a>
@@ -619,4 +664,6 @@ if __name__ == "__main__":
     base_dir = Path(__file__).resolve().parent
     src = Path(sys.argv[1]) if len(sys.argv) > 1 else base_dir / "biblical-creation-epistemic-framework.md"
     dst = Path(sys.argv[2]) if len(sys.argv) > 2 else base_dir / "index.html"
+    if len(sys.argv) == 1:
+        build_references(src, base_dir.parent / "skills" / "bcef" / "references")
     build(src, dst)

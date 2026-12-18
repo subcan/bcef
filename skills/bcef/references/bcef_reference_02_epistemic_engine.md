@@ -1,83 +1,67 @@
-# BCEF Reference 02: Epistemic Engine (§§6 to 9)
+# BCEF reference 02 — Epistemic engine
+
+Phase 3 (2026-12-18)
 
 ## 6. Dual epistemic pipelines
 
-Statements called "observations" often hide calibration models or historical assumptions. BCEF separates claims into two parallel pipelines. Both include a corrigible human step.
+Track both sources of knowledge. Human interpretation can err in either.
 
 ### 6.1 Revealed pipeline (divine testimony)
 
-1. **Scriptural text:** God's revealed Word, accepted as true and authoritative (§1.1), even without human eyewitnesses.
-2. **Exegetical interpretation (corrigible):** Human analysis of the text under §3.
-3. **Established biblical warrant or boundary:** The resulting theological, ethical, or historical constraint.
+Start with the authoritative text (§1.1). Interpret it under §3. State the resulting theological, ethical, or historical constraint and identify the human inference.
 
 ### 6.2 Empirical pipeline (human observation and inference)
 
-1. **Human empirical observation:** Direct or near-direct data, including instrument readings, images, counts, measured positions, spectra, lab results, and repeatable events.
-2. **Calibrated measurement:** Raw observations converted through an explicit procedure and calibration model. Keep material calibration assumptions visible.
-3. **Derived physical quantity:** Values calculated from measurements using a physical model (such as inferred mass, distance, temperature, or composition).
-4. **Physical interpretation:** An explanation of observations or derived quantities under stated physical assumptions.
-5. **Out-of-domain extrapolation or historical reconstruction:** A state, forecast, transferred effect, or past sequence inferred outside directly tested conditions.
+1. **Observation.** Record readings, images, counts, positions, spectra, laboratory results, or repeatable events.
+2. **Calibration.** Identify the procedure, model, and material assumptions that convert readings to measurements.
+3. **Derived quantity.** State the model used to calculate mass, distance, temperature, composition, or another quantity.
+4. **Physical interpretation.** Explain the findings under stated physical assumptions.
+5. **Extrapolation or reconstruction.** Identify any state, forecast, transferred effect, or history inferred beyond tested conditions (§7.2).
 
-$$
-\boxed{\text{measurement} \neq \text{interpretation} \neq \text{extrapolation / historical reconstruction}}
-$$
-
-Never promote an interpretation, extrapolation, or historical reconstruction to an empirical observation because it is widely accepted.
+Trace each inference to its inputs. Check whether disputed assumptions shaped sampling, calibration, or analysis. Recalculate affected results where possible. Otherwise state the dependency and uncertainty. Widespread acceptance cannot turn an inference into an observation.
 
 ## 7. Epistemic access and out-of-domain extrapolation
 
 ### 7.1 Three-tier epistemic access spectrum
 
-1. **Experimental-operational:** Controlled, repeatable intervention in the present. This domain has the highest testability and primary research priority.
-2. **Observational-present:** Ongoing present processes measured without experimental control (such as meteorology, epidemiology, ongoing astrophysics, and seismology). This domain relies on sampling, confounder controls, and instrument models.
-3. **Historical-reconstructive:** Unrepeatable past states inferred from present traces (such as origins cosmology, paleontology, and historical geology). This domain has the highest sensitivity to assumptions.
+Classify each component by how the evidence was obtained. Assess its reliability separately.
+
+1. **Experimental-operational.** Controlled, repeatable interventions have first research priority and allow direct tests of intervention effects.
+2. **Observational-present.** Measure ongoing processes without intervention, as in meteorology, epidemiology, astrophysics, or seismology. Check sampling, confounding, and instrument models.
+3. **Historical-reconstructive.** Infer unrepeatable past states from present traces, as in historical geology, origins cosmology, or paleontology. Check how alternative histories fit the same traces.
 
 ### 7.2 General out-of-domain extrapolation
 
-Historical reconstruction is one case of extrapolating beyond tested conditions. Scientific claims extrapolate across four axes:
+Identify each transfer beyond tested conditions.
 
-1. **Temporal-backward:** Inferring unobserved past states.
-2. **Temporal-forward:** Forecasting future states over unvalidated horizons.
-3. **Scale or system transfer:** Extending lab-to-field, in-vitro-to-human, or small-sample-to-population results.
-4. **Regime transfer:** Applying a calibrated model outside its tested parameter space.
+- **Backward in time.** Reconstruct unobserved states. Even within a tested domain, check whether different starting states could yield the same record.
+- **Forward in time.** Predict beyond validated horizons.
+- **Scale or system.** Transfer from laboratory to field, cells to people, or sample to population.
+- **Regime.** Apply a model outside its tested parameter range.
 
-Every extrapolation depends on an assumption vector $A_{\text{extrapolation}}$ covering initial conditions, continuity, rates, environment, regime invariance, model selection, and intervening events:
-
-$$
-O_{\text{observed}} + L_{\text{local}} + A_{\text{extrapolation}} \rightarrow C_{\text{candidate}} \qquad \text{not} \qquad O_{\text{observed}} + L_{\text{local}} \rightarrow C_{\text{fact}}.
-$$
-
-Changing $A_{\text{extrapolation}}$ changes $C_{\text{candidate}}$ without changing $O_{\text{observed}}$ or $L_{\text{local}}$. Any extrapolated conclusion stays conditional unless independently established.
+List assumptions $A_{\text{extrapolation}}$ about initial conditions, continuity, rates, environment, regime stability, model choice, and intervening events. Vary disputed assumptions over justified alternatives. Identify which changes affect the verdict. Different assumptions can yield different conclusions from the same observations and local laws. Each extrapolation remains conditional unless independently established.
 
 ### 7.3 Biblical history and experimental reproducibility
 
-BCEF accepts a biblical historical event as fact even when it cannot be reproduced now:
-
-$$
-\text{not reproducible} \not\Rightarrow \text{not historical}.
-$$
-
-This rule includes miracles. A miracle may occur again, but repetition is not necessary for the original event to be true.
+God's testimony establishes biblical events (§1.1). A miracle may recur. Its historical truth requires no repetition.
 
 ## 8. Laws, constants, initial conditions, and boundary events
 
-Keep these four categories separate:
-
-- **Operational laws** are repeatably observed relationships in tested domains. They govern transitions $S_t \rightarrow S_{t+\Delta t}$ within their justified domain, but they do not prove every present state arose by running those laws backward indefinitely.
-- **Physical constants** (such as $c$, $G$, particle masses, and coupling constants) are measured values within uncertainty under current conditions. Claims about past values need separate evidence. Do not invoke changing constants only to rescue an incompatible model. In relativity, $c$ is the invariant causal speed of spacetime structure, and writing $c=1$ is a unit convention.
-- **Created initial conditions** ($S(t_0) = S_{\text{created}}$) are valid starting states established by God and require no derivation from an earlier natural state.
-- **Boundary events** (the Fall, Flood, Babel, and miracles) can break continuity assumptions in specific domains. Evaluate their relevance case by case instead of assuming universal impact.
+- **Operational laws** describe repeatable transitions within tested conditions. They cannot establish an indefinite past by themselves.
+- **Physical constants.** State units, conditions, and uncertainty for measured quantities. Justify past values independently. Never vary constants solely to rescue a model. In relativity, $c$ sets the invariant causal speed. Writing $c=1$ selects units.
+- **Created initial conditions** require no prior natural state (§4).
+- **Boundary events** may interrupt continuity in relevant domains (§5). Justify each proposed effect.
 
 ## 9. Certainty and claim classification
 
-Assign every evaluated proposition one epistemic class:
+Classify each proposition by its warrant. State the source, scope, and uncertainty separately. When several grounds support one proposition, record each ground without counting shared evidence twice.
 
-| Class | Definition | Notes |
-| --- | --- | --- |
-| `C1` Revealed fact | Explicitly established by Scripture (Creation, Fall, Flood, Babel, biblical miracles). | Includes the 6,000-year chronology as a binding premise derived from Genesis 5 and 11. |
-| `C2` Observed fact | Directly measured, experimentally observed, or historically witnessed in created history. | Differs from C1 by source of knowledge, not by being less factual. |
-| `C3` Strong inference | Follows closely from C1 or C2 facts and established logical or physical relationships. | Requires few substantive assumptions. |
-| `C4` Model-dependent inference | Depends materially on assumptions about initial conditions, continuity, rates, regime invariance, or model choice. | Most historical reconstructions and derived parameters belong here. |
-| `C5` Speculation | Logically possible but insufficiently established. | Do not treat as operational or historical fact. |
+| Class | Decision rule |
+| --- | --- |
+| C1 Revealed fact or binding premise | Mark **explicit** for what Scripture directly establishes, including biblical historical events. Mark **derived premise** for the adopted chronology (§1.2). Both bind this analysis. |
+| C2 Observed fact | State exactly what was measured, witnessed, or recorded. Identify the observer and distinguish a report from what it asserts. |
+| C3 Strong inference | The conclusion follows from C1 or C2 through established relationships and remains stable under justified alternatives. State any material assumptions. |
+| C4 Model-dependent inference | Identify the model and the assumption or model choice on which the conclusion materially depends. |
+| C5 Speculation | A possible explanation lacks sufficient support. Identify what would test it. |
 
-> [!WARN] **Admissibility is a separate gate:** A model can be mathematically coherent yet historically or scripturally inadmissible. For example, a simulation can need eight billion modeled years, while the 6,000-year boundary excludes eight billion years of actual history.
+C1 and C2 distinguish sources. Confidence in a reading depends on its reliability. Classify the warrant for an inference separately from its admissibility (§14). When the proposition or evidence is missing, record what is unknown. Do not invent a hypothesis to classify it.

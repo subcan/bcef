@@ -1,28 +1,30 @@
-# BCEF Reference 04: Cosmology and Long-Timescale Models (§§20 to 22)
+# BCEF reference 04 — Cosmology and long-timescale models
+
+Phase 3 (2026-12-18)
 
 ## 20. Cosmology constraints
 
 ### 20.1 Heavenly lights have an Earth-directed purpose
 
-Genesis 1:14 to 18 gives the heavenly lights an Earth-directed purpose. They separate day from night, give light on Earth, and mark signs, seasons, days, and years. BCEF treats this relation to Earth as intentional, not accidental. Because the text does not specify the complete physical mechanism of light propagation, mechanistic explanations remain candidate models unless separately established.
+God appointed the lights to separate day from night, illuminate Earth, and mark signs, seasons, days, and years (Genesis 1:14 to 18). This intentional purpose leaves propagation mechanisms open to separate investigation.
 
 ### 20.2 Celestial visibility can be temporally ordered
 
-Genesis 1:14 assigns heavenly lights a role as signs. BCEF does not require every celestial light to be visible from Earth at every moment. A light can become observable at an appointed time to fulfill a sign-purpose (compare Matthew 2:1 to 10). That passage establishes a timed sign without specifying photon propagation, emission date, or a distant-light model.
+A light may appear at an appointed time. Continuous visibility of every light is unnecessary. Matthew 2:1 to 10 records a timed sign without specifying propagation, emission date, or a distant-light model.
 
 ### 20.3 Partial simultaneous visibility
 
-Better instruments can detect faint light already reaching Earth, so present non-detection does not prove non-existence. Additional light may also become visible only when its appointed purpose requires it. BCEF does not equate currently observable with all that exists. Genesis 1:14 to 18 does not specify whether material extent exists beyond everything humans will ever observe, so any unobservable extent stays unresolved.
+Improved instruments may detect light already arriving. Other light may become visible at its appointed time. Non-detection alone cannot establish absence. Genesis 1:14 to 18 leaves any extent beyond all possible human observation unresolved.
 
 ## 21. Long-timescale models
 
-A model requiring millions or billions of years cannot describe actual history in BCEF. Separate these two statements:
+**Never convert a modeled duration into an actual age.** BCEF excludes millions or billions of years of actual past history (§1.2).
 
 > [!WARN] **Historically inadmissible:** Process $P$ ran continuously for two billion years and produced $X$.
 
 > [!NOTE] **Permissible conditional model:** Under model $M$, process $P$ at rate $r$ requires about two billion modeled years to produce $X$ from assumed precursor $S_0$.
 
-A long-timescale model has value only when it clarifies present behavior, yields a testable result, solves a present problem, or separates viable models. Never convert a modeled duration into an actual age.
+**Example.** Suppose researchers attribute beak shape differences between two bird populations to millions of years of evolution. Audit sampling, measurements, and analysis. Retain supported differences. Exclude the claimed duration as history. Treat rates calculated from it as conditional. Assess the mechanism separately. Do the differences persist after accounting for body size?
 
 ## 22. Working metaphysical hypothesis
 

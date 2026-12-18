@@ -1,24 +1,26 @@
-# BCEF Reference 03: Procedures and Governance (§§10 to 19)
+# BCEF reference 03 — Procedures and governance
+
+Phase 3 (2026-12-18)
 
 ## 10. Three-tier scriptural alignment
 
-Every scientific and historical claim must align with Scripture. No empirical field is autonomous from God's Word. Check claims across three ordered tiers:
+All empirical fields answer to Scripture. Record each applicable check once.
 
-1. **Tier 1, epistemic and metaphysical alignment (always active):** Check whether the claim and its methods meet §2 standards (sustained order without closed naturalism, honest calibration, independent corroboration, adversarial testing, and disclosed uncertainty).
-2. **Tier 2, domain and anthropological alignment (active when touched):** Check compatibility with biblical teaching on human nature, moral agency, stewardship, design, and ethics (in fields such as medicine, psychology, sociology, economics, and artificial intelligence).
-3. **Tier 3, historical and physical boundary alignment (active when crossed):** Check compatibility with biblical chronology and boundary events (§§1.2, 4, 5).
+1. **Tier 1, always.** Apply §2, including sustained order without assuming a closed natural system. Record method findings under §11.
+2. **Tier 2, when relevant.** Check biblical teaching on human nature, agency, stewardship, design, and ethics. Distinguish misconduct from evidence against a claim.
+3. **Tier 3, when crossed.** Identify chronology and relevant historical or physical boundaries (§§1, 4, 5). Decide compatibility at §14B.
 
 ## 11. Operational and statistical criteria
 
-To compare competing scientific claims and models, run five operational audits grounded in §2:
+Before these five audits, check whether the premises support the conclusion. Identify any invalid step and its effect. A failed argument leaves independent support intact. Mark inapplicable checks and explain why.
 
 | Audit | Standard | Section 2 link |
 | --- | --- | --- |
 | Measurement and calibration | Separate raw data from calibration, preprocessing, and derived values. Confirm units and baselines stay fixed and transparent. | §2.4 |
-| Causal and correlational tier | Separate interventional causation (controlled experiments) from observational association. Do not state correlations as causes. | §2.3 |
-| Statistical and replication rigor | Examine effect size, error bounds, confounder controls, pre-registration, and independent replication. | §2.5, §2.7 |
+| Causal and correlational tier | Separate association from causation. Specify the intervention, comparison, population, outcome, time, and assumptions needed to identify an effect. Prefer controlled tests. Association alone is insufficient. | §2.3 |
+| Statistical and replication rigor | Check effect measures, baseline risks where relevant, uncertainty, confounding, selection, missing data, multiple tests, preregistration, and replication. | §2.5, §2.7 |
 | Predictive risk and falsifiability | Prefer models that survive risky out-of-sample predictions over models kept alive by post-hoc parameter tuning. | §2.3, §2.6 |
-| Evidence independence | Confirm corroboration rests on independent datasets and methods, not one dataset, shared simulation codebase, or circular citation chain. | §2.5 |
+| Evidence independence | Trace shared data, instruments, code, assumptions, and citations. Credit each analysis only for what it independently tests. | §2.5 |
 
 ## 12. Model management
 
@@ -26,7 +28,7 @@ Keep models subordinate to revealed facts, reliable observations, and establishe
 
 ### 12.1 Preferred-model rule
 
-Prefer the model that meets BCEF premises and §11 rules and explains the most reliable data. It must need the fewest unsupported assumptions, ad hoc exceptions, and extra parts. Best fit means overall adequacy under these limits, not the shortest summary.
+Compare models on the same question and evidence after §14 A through D. Prefer greater reliable coverage with fewer unsupported assumptions, exceptions, and unnecessary parts. Weigh assumptions by their support and impact on the result. If tradeoffs prevent a justified ranking, keep all viable models unranked. Name a test that could separate them, if available.
 
 ### 12.2 Keep alternatives
 
@@ -34,7 +36,7 @@ Record every viable model even when one is preferred. Allow models to be kept, m
 
 ### 12.3 Unknown is permitted
 
-If no adequate physical model exists, record the relationship as unresolved:
+When evidence cannot distinguish alternatives, record what remains unknown. For an unexplained physical link, use:
 
 > **Scripture establishes event $E$, observation establishes condition $O$, and the physical link between them is not currently known.**
 
@@ -57,40 +59,36 @@ Do not invent mechanisms only to close an explanatory gap.
 
 ## 13. Apparent conflict procedure
 
-Under §6, genuine conflict never occurs between Scripture and raw observation. Apparent conflicts occur between human exegesis (§6.1) and human empirical inference or extrapolation (§6.2). When a scientific conclusion appears to conflict with Scripture, follow these steps:
+Scripture and genuine observation agree. When an apparent conflict arises, use the record from §15.
 
-1. Decompose the scientific claim through all five layers of §6.2 to isolate raw observations from calibration, derived values, and extrapolation.
-2. List the operational laws, initial conditions, continuity or regime-transfer assumptions, and intervening historical assumptions ($A_{\text{extrapolation}}$).
-3. Identify the relevant biblical warrant or historical constraint, separating explicit text from human inference (§3.7).
-4. Mark the exact point where the incompatibility appears.
-5. If an empirical assumption fails, revise the model and keep the raw data. If a human exegetical inference fails, correct the exegesis. If tension remains, record the conflict as unresolved.
-
-> **Preserve empirical data. Expose every assumption required to turn that data into a claim about unobserved regimes or unobserved history.**
+1. Check all five empirical layers (§6.2), laws, starting conditions, transfers, and intervening events (§§7 to 8).
+2. Separate the biblical text from human inference (§3). Locate the exact incompatible statements.
+3. Correct faulty exegesis, measurement, calibration, or modeling. Preserve original records and flag errors. Reassess dependent conclusions. Record any remaining tension as unresolved.
 
 ## 14. Model admissibility test
 
-Test candidate models against five gates in order:
+Apply gates to each claim or model use. Reuse findings from §§10 and 11. Justify each result (pass, fail, unresolved, or inapplicable).
 
-A. **Biblical admissibility:** Check all applicable tiers of §10 (Tier 1 always, Tier 2 when touched, Tier 3 when crossed). If the model fails, reject it as a description of actual reality or history.
-B. **Temporal admissibility:** For historical claims, check that the process fits inside the 6,000-year chronology and respects biblical boundaries. If not, reject it as actual history.
-C. **Empirical compatibility:** Check that the model accounts for reliable observations. If not, revise or reject it.
-D. **Operational and statistical compatibility:** Check §11 criteria and confirm the model does not contradict repeatable science in tested regimes without specific justification.
-E. **Comparative model quality:** After a model passes A to D, compare viable models by explanatory coverage, assumption cost, and simplicity.
+A. **Biblical.** Exclude claims contradicting established scriptural teaching (§10). Assess chronology at B, evidence and conduct at D.
+B. **Temporal.** Exclude histories incompatible with the available interval or relevant boundaries (§§1, 4, 5). Leave borderline cases unresolved if precision is insufficient. Retain valid conditional calculations.
+C. **Empirical.** Compare predictions with reliable observations within scope, allowing for uncertainty. Revise or reject contradicted models. Missing tests leave compatibility unresolved.
+D. **Operational.** Check methods (§11), conduct (§10), and consistency with tested science. Flag invalid evidence and withhold unsupported conclusions. Record ethical violations separately. Method failure alone cannot disprove a claim.
+E. **Comparison.** Rank only models passing all applicable gates A–D (§12). Ranking is optional.
+
+If a gate fails, locate the conflict, reassess dependent claims, and review independent findings. Preserve reliable findings, useful methods, and valid conditional results with their assumptions. A study may yield no reliable findings.
 
 ## 15. Claim-evaluation procedure
 
-Evaluate any scientific or historical claim in this order:
-
-1. State the claim precisely.
-2. Identify its epistemic access tier (§7.1).
-3. Decompose the claim into raw observations, calibrated measurements, derived quantities, physical interpretations, and extrapolations (§6.2).
-4. List all invoked operational laws, initial conditions, and $A_{\text{extrapolation}}$ assumptions (§§7.2, 8).
-5. Run the Three-Tier Scriptural Alignment check (§10), checking biblical boundaries and the 6,000-year domain if Tier 3 applies.
-6. Run the five Operational and Statistical Audits (§11).
-7. Classify each component as `C1` to `C5` (§9). Keep valid `C2` and `C3` components even if an extrapolated conclusion fails.
-8. Run the Model Admissibility Test (§14).
-9. Record viable alternatives, select the preferred model without promoting it to fact, and log any unresolved conflict (§§12, 13).
-10. Before investing further effort in historical reconstruction, check whether it yields present scientific value (§16).
+1. State each claim separately. Include findings beyond the authors’ main argument.
+2. Identify access (§7.1).
+3. Record scriptural warrant (§6.1) and distinguish applicable empirical layers (§6.2).
+4. List laws, initial conditions, and extrapolation assumptions (§§7.2, 8).
+5. Check applicable scriptural tiers, chronology, and boundaries (§10).
+6. Check reasoning and run applicable audits (§11).
+7. Hold BCEF’s axioms fixed. Vary disputed empirical, interpretive, and modeling assumptions (§7.2). Identify what remains supported and classify each component (§9).
+8. Apply gates A–E (§14). State each verdict and what could change it.
+9. Record alternatives, preferences, and unresolved conflicts (§§12–13). Preference establishes no fact.
+10. Report retained findings, useful methods, anomalies, and testable questions. Cite figures, tables, or passages. Apply §16 to follow-up.
 
 ## 16. Research priority rule
 
@@ -105,33 +103,20 @@ Record speculative reconstructions (such as pre-Flood details or long-timescale 
 
 ## 17. Scientific consensus and motive
 
-Mainstream scientific consensus conflicts with a 6,000-year chronology in cosmology, geology, and evolutionary biology, and it can overstate certainty in operational fields. That conflict is between models and interpretations. It does not establish the personal motive of any scientist. Evaluate claims by separating data, calibration, assumptions, independent corroboration, and extrapolation instead of assigning motives to researchers.
+Apply the same scrutiny to claims that support or challenge BCEF. Identify where an assumption affects the result. Preserve contrary evidence. Agreement cannot establish certainty by itself, and disagreement cannot establish motive.
 
 ## 18. Quick reference rules
 
-| # | Governing rule | Section |
-| --- | --- | --- |
-| 01 | Scripture is true and authoritative. God's testimony suffices for biblical history. Human exegesis stays corrigible. | §1.1, §3 |
-| 02 | Present creation is about 6,000 years old with finite bounds $[t_0, t_e)$. No actual physical history precedes $t_0$. | §1.2, §1.3 |
-| 03 | Every scientific claim aligns with Scripture across Tiers 1, 2, and 3. Separate Scriptural Warrant from Empirical Specification. | §2, §3.1, §10 |
-| 04 | Creation is not accelerated natural formation. Origin and subsequent behavior are separate questions. | §4 |
-| 05 | Never assume continuity across the Fall, Flood, Babel, or recorded miracles. | §5 |
-| 06 | Keep raw observation, calibrated measurement, derived quantity, interpretation, and extrapolation strictly separate. | §6 |
-| 07 | Expose $A_{\text{extrapolation}}$ on all backward, forward, scale, and regime projections. Never turn model time into actual age. | §7, §21 |
-| 08 | Prefer controlled tests, transparent calibration, independent replication, and risky predictions over consensus. | §2, §11, §17 |
-| 09 | Preserve raw data when resolving conflicts. Keep viable models, and accept "unknown" without inventing mechanisms. | §12, §13 |
-| 10 | Give present operational science top research priority. Treat celestial light mechanisms as models unless Scripture or data establishes them. | §16, §20 |
+- **Premises and interpretation** (§§1 to 3). Trust God's testimony. Check human readings and test empirical details.
+- **Origins and boundaries** (§§4 to 5, 8, 21). Justify continuity. Distinguish behavior from origin and model time from history.
+- **Evidence** (§§6 to 11, 17). Separate the five layers. Expose assumptions, classify each claim, and check independent support.
+- **Decisions** (§§12 to 16). Review every claim under §15. Report what survives and what merits testing. Allow unknowns.
+- **Celestial models** (§§20, 23.2). Purpose alone establishes no mechanism.
 
 ## 19. When to apply
 
-Apply BCEF in these tasks:
+Use BCEF for empirical, statistical, causal, and predictive claims, measurement and replication audits, origin and boundary questions, model comparison, apparent conflicts, and historical research priorities. Use §10 to determine which tiers apply.
 
-- Evaluate empirical, statistical, causal, or predictive claims under Tiers 1 and 2.
-- Audit measurement integrity, calibration, or independent replication.
-- Evaluate origin claims, long-timescale models, or extrapolations across biblical boundaries.
-- Compare competing models or resolve apparent conflicts between observation and human exegesis.
-- Decide whether a historical speculation has present scientific value.
-
-Topic-specific analyses and domain modules must cite BCEF and keep their model assumptions subordinate to its premises and certainty classes.
+Domain analyses and modules must cite BCEF and respect its premises and classifications.
 
 > [!NOTE] **Human accountability:** Rule enforcement and epistemic accountability belong to the human evaluator. Automated tools or AI systems can assist in drafting analyses, but they do not enforce BCEF constraints or accept correction.

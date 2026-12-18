@@ -1,51 +1,41 @@
-# BCEF Reference 05: Worked Examples (§23)
+# BCEF reference 05 — Worked examples
+
+Phase 3 (2026-12-18)
 
 ## 23. Worked examples
 
 ### 23.1 Spiral galaxies
 
-Represent a present spiral galaxy as $G_{\text{now}}$. A conventional reconstruction proposes:
-
-$$
-G_{\text{precursor}} \xrightarrow[\text{billions of years}]{\text{gravity + gas dynamics + star formation}} G_{\text{now}}.
-$$
-
-BCEF replaces that inadmissible origin claim with:
-
-$$
-G_{\text{created}} \xrightarrow[\leq 6000\text{ years}]{\text{actual subsequent history}} G_{\text{now}}.
-$$
-
-A created galaxy can begin with spiral structure, stellar populations, orbital organization, chemical composition, and magnetic fields already intact. Primary operational questions focus on how the galaxy behaves today and what changes can occur within 6,000 years.
+Distinguish the observed pattern from the inferred source state (§23.2). A reconstruction requiring billions of years of gravity, gas dynamics, and star formation fails §1.2 as actual history. The chronology alone leaves the initial structure unknown. A galaxy could begin with spiral structure, stellar populations, orbital organization, chemical composition, and magnetic fields. Study present behavior and changes possible within the available history.
 
 ### 23.2 Distant light and timed signs
 
-Distant light is one application of §20, not BCEF's organizing problem. Under the 6,000-year chronology, ordinary propagation at the measured vacuum causal speed $c$ cannot produce a multi-million-year or multi-billion-year photon travel history. In relativity, $c$ sets invariant causal structure, and photons travel at that limit in vacuum. Evaluate two questions separately:
+Apply §20. In relativity, photons travel locally at $c$ in vacuum. Separate two questions.
 
-- **Q1 (Origin-history):** How long has the arriving light existed as actual physical history? BCEF excludes multi-million-year travel histories but does not fix the exact age of a specific signal. Derived spatial distance remains useful when its §6.2 calibration assumptions stay explicit.
-- **Q2 (Correspondence):** Which state of the source does the arriving signal represent?
+- **Q1. How old is the signal?** Specify the clock and frame used for elapsed history. BCEF excludes millions or billions of actual years without fixing a signal's age. State the assumptions behind any derived distance (§6.2).
+- **Q2. Which source state does it represent?** Light available on Day 4 belonged to created history (C3). Exact correspondence with every source feature then (current-state-on-Day-4) requires further argument (C4).
 
-Day-4 light belonged to the actual created state with no pre-creation history (`C3`). Claiming that every received feature matched the distant object's exact state on Day 4 (`current-state-on-Day-4`) requires an extra argument (`C4`). A literally unchanging Day-4 image fails to explain changing signals, though a created field could carry an ordered sequence. Observed variation shows change in the received record, not necessarily the source's state today.
+A changing record excludes a literally fixed received image. A created field could carry an ordered sequence. Variation alone cannot establish present correspondence.
 
 | Candidate model | Class & status | Notes |
 | --- | --- | --- |
-| Current-state-today (project owner's preferred view) | `C4`, retained candidate | Arriving information represents the source's current state today. Preference does not establish comparative superiority or complete §14 tests. |
+| Current-state-today (project owner's preferred view) | `C4`, retained candidate | Arriving information represents the source’s current state. Define simultaneity and the physical correspondence rule. Owner preference supplies no §14 ranking. |
 | Authored time-varying record or created light field | `C4`, retained candidate | Authorship describes how a record is set, while correspondence describes what it represents. These are not mutually exclusive. |
-| Temporally ordered arrival, synchronization, or causal-geometry models | `C4`, retained candidate | Alters coordinate distance versus elapsed history, or sets non-ordinary initial conditions. Ordinary propagation during created history is also permitted if it passes §14. |
-| Incomplete physical understanding | Unresolved | Permitted under §12.3. All broad candidates remain unresolved in compatibility and comparative ranking pending §12.4 registry audits. |
+| Temporally ordered arrival, synchronization, or causal-geometry models | `C4`, retained candidate | Specify geometry, initial conditions, or arrival rules. Distinguish coordinate changes from changes in observable predictions. Ordinary propagation during created history is also permitted if it passes §14. |
+| Incomplete physical understanding | Unresolved | Permitted under §12.3. C4 labels describe conditional model claims. Compatibility and ranking remain unresolved pending §12.4 audits. |
 
-Improved instruments detect light already reaching Earth (§20.3), so a new detection proves neither first arrival nor `current-state-today` correspondence. The finite duration of creation selects no specific light model. BCEF adopts no 2,000-year phase scheme, no 7,000-to-10,000-year duration cap, and no near-endpoint prediction. The terminal boundary stays undated (§1.3).
+A new detection alone establishes neither first arrival nor present correspondence (§20.3). Compare what each model predicts for repeated observations of a variable source. If predictions coincide, those observations cannot select a model. The finite duration of creation selects no specific light model. BCEF adopts no 2,000-year phase scheme, no 7,000-to-10,000-year duration cap, and no near-endpoint prediction. The terminal boundary stays undated (§1.3).
 
 ### 23.3 Pre-Flood environment
 
-Do not assume present atmospheric or environmental conditions match pre-Flood conditions (§5.2). Develop a pre-Flood model only when it explains a present observation, clarifies a biblical consequence, solves a present problem, or separates competing models (§16). Keep the water-canopy model as a candidate model, not a revealed fact.
+Apply §5.2 to atmospheric and environmental continuity and the water-canopy hypothesis. Pursue a reconstruction only for one of the four purposes in §16.
 
 ### 23.4 General operational science (observational nutrition study)
 
-> [!CARD] **Claim:** "A 10-year observational cohort study shows consuming Food X increases mortality by 25%, proving Food X causes premature death."
+> [!CARD] **Hypothetical claim.** “A 10-year observational cohort study shows consuming Food X increases mortality by 25%, proving Food X causes premature death.”
 >
-> - Epistemic access tier (§7.1): Observational-present (non-interventional).
-> - Decomposition (§6.2): Raw data (`C2`) are self-reported food questionnaires and death-registry counts. The 25% figure is a derived hazard ratio (`C4`) sensitive to covariate choices. "Causes premature death" is a causal extrapolation (`C5`).
-> - Three-tier alignment (§10): Tier 1 fails measurement integrity if recall surveys are treated as exact intake (§2.4) and fails adversarial examination if healthy-user confounders stay unaddressed (§2.6). Tier 2 touches human health and stewardship, where overstated causal claims violate truthfulness. Tier 3 is not crossed.
-> - Operational audit (§11): Fails the causal-versus-correlational check. Require absolute risk difference, confidence intervals, and independent randomized trials (§2.3, §2.5).
-> - Verdict (§9): Keep questionnaire and registry counts as noisy `C2` data, classify the hazard ratio as `C4`, and reject the causal claim as unsupported `C5` speculation until controlled trials confirm it.
+> - **Access and data.** Observational-present. If verified, questionnaire responses and registry entries are C2 records. Check recall, exposure classification, and outcome ascertainment.
+> - **Estimate.** The wording leaves the measure unspecified. Request the comparison group, time window, baseline and absolute risks, effect measure, uncertainty, and analysis. A hazard ratio of 1.25 would not establish a 25% rise in ten-year risk.
+> - **Alignment.** Tier 1 requires honest measurement and alternative explanations. Tier 2 concerns health and truthful communication. Tier 3 does not apply.
+> - **Audit.** Check confounding, selection, missing records, model sensitivity, and independent tests. Specify how the comparison would isolate the effect of Food X. Prefer independent controlled trials where feasible.
+> - **Verdict.** The summary does not establish causation. Classify a verified model-sensitive association as C4. The causal hypothesis remains C5 on this record. Reassess if stronger evidence addresses the competing explanations.
